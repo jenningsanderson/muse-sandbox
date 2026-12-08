@@ -1,0 +1,20 @@
+[project]
+name = "morrell-mountain"
+version = "0.1.0"
+description = "Sentinel-2 snow cover and snowline monitoring for Morrell Mountain, Swan Range, MT"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy",
+    "pillow",
+    "planetary-computer",
+    "pystac-client",
+    "rasterio",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build]
+allow-direct-references = true
