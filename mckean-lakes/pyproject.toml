@@ -1,0 +1,21 @@
+[project]
+name = "mckean-lakes"
+version = "0.1.0"
+description = "Sentinel-2 snow cover and snowline monitoring for the McKean Lakes basin, Valhalla Provincial Park, BC"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "matplotlib",
+    "numpy",
+    "pillow",
+    "planetary-computer",
+    "pystac-client",
+    "rasterio",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build]
+allow-direct-references = true
