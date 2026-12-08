@@ -1,0 +1,24 @@
+[project]
+name = "helena-lake-ice"
+version = "0.1.0"
+description = "Sentinel-1 / Sentinel-2 lake-ice monitoring for Overture Maps water polygons within 100 km of Helena, MT"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "duckdb",
+    "matplotlib",
+    "numpy",
+    "planetary-computer",
+    "pyproj",
+    "pystac-client",
+    "rasterio",
+    "requests",
+    "shapely",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build]
+allow-direct-references = true
