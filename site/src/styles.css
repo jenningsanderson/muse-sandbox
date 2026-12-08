@@ -491,3 +491,117 @@ h1 {
   font-size: 0.88rem;
   line-height: 1.5;
 }
+
+/* ---- per-lake detail view ---- */
+.back-link {
+  margin: 0 0 4px;
+}
+
+.detail-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+  gap: 18px;
+  align-items: start;
+  margin: 14px 0 8px;
+}
+
+@media (max-width: 800px) {
+  .detail-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+.detail-map {
+  height: 340px;
+  border-radius: 10px;
+  border: 1px solid var(--panel-edge);
+  overflow: hidden;
+  background: var(--bg-soft);
+}
+
+.detail-side h2 {
+  margin-top: 0;
+}
+
+.callouts {
+  margin: 0;
+  padding-left: 18px;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+.callouts li {
+  margin-bottom: 8px;
+}
+
+.callouts strong {
+  color: var(--text);
+}
+
+.band-toggle {
+  display: inline-flex;
+  gap: 4px;
+  margin-left: 10px;
+}
+
+.band-toggle button {
+  background: var(--panel);
+  color: var(--muted);
+  border: 1px solid var(--panel-edge);
+  border-radius: 6px;
+  padding: 3px 12px;
+  cursor: pointer;
+  font: inherit;
+  font-size: 0.85rem;
+}
+
+.band-toggle button.active {
+  color: var(--text);
+  border-color: var(--accent);
+}
+
+.chip-panel img {
+  max-height: 420px;
+  object-fit: contain;
+  background: #000;
+}
+
+.chart {
+  margin: 10px 0 18px;
+}
+
+.chart figcaption {
+  color: var(--muted);
+  font-size: 0.88rem;
+  margin-bottom: 4px;
+}
+
+.chart svg {
+  width: 100%;
+  height: auto;
+  background: var(--bg-soft);
+  border: 1px solid var(--panel-edge);
+  border-radius: 8px;
+}
+
+.chart-grid {
+  stroke: var(--panel-edge);
+  stroke-width: 0.6;
+  stroke-dasharray: 3 4;
+}
+
+.chart-axis {
+  fill: var(--muted);
+  font-size: 9px;
+}
+
+.chart-threshold {
+  stroke: #ee8822;
+  stroke-width: 1;
+  stroke-dasharray: 5 4;
+}
+
+.chart-threshold-label {
+  fill: #ee8822;
+  font-size: 9px;
+}

@@ -5,21 +5,24 @@ import Home from './components/Home.jsx';
 const McKeanView = lazy(() => import('./views/McKeanView.jsx'));
 const MorrellView = lazy(() => import('./views/MorrellView.jsx'));
 const LakeIceView = lazy(() => import('./components/LakeIceView.jsx'));
+const LakeDetail = lazy(() => import('./components/LakeDetail.jsx'));
 
 function routeFromHash() {
   const h = window.location.hash.replace(/^#/, '');
-  if (h.startsWith('/valhalla')) return 'valhalla';
-  if (h.startsWith('/morrell')) return 'morrell';
-  if (h.startsWith('/lake-ice')) return 'lake-ice';
-  return 'home';
+  if (h.startsWith('/valhalla')) return { route: 'valhalla' };
+  if (h.startsWith('/morrell')) return { route: 'morrell' };
+  const m = h.match(/^\/lake-ice\/(.+)$/);
+  if (m) return { route: 'lake-detail', lakeId: decodeURIComponent(m[1]) };
+  if (h.startsWith('/lake-ice')) return { route: 'lake-ice' };
+  return { route: 'home' };
 }
 
 export default function App() {
-  const [route, setRoute] = useState(routeFromHash);
+  const [{ route, lakeId }, setParsed] = useState(routeFromHash);
 
   useEffect(() => {
     const onChange = () => {
-      setRoute(routeFromHash());
+      setParsed(routeFromHash());
       window.scrollTo(0, 0);
     };
     window.addEventListener('hashchange', onChange);
@@ -36,7 +39,7 @@ export default function App() {
         <nav className="topnav">
           <a href="#/valhalla" className={route === 'valhalla' ? 'active' : ''}>McKean Lakes</a>
           <a href="#/morrell" className={route === 'morrell' ? 'active' : ''}>Morrell Mountain</a>
-          <a href="#/lake-ice" className={route === 'lake-ice' ? 'active' : ''}>Helena Lake Ice</a>
+          <a href="#/lake-ice" className={route === 'lake-ice' || route === 'lake-detail' ? 'active' : ''}>Helena Lake Ice</a>
         </nav>
       </header>
 
@@ -46,6 +49,7 @@ export default function App() {
           {route === 'valhalla' && <McKeanView />}
           {route === 'morrell' && <MorrellView />}
           {route === 'lake-ice' && <LakeIceView />}
+          {route === 'lake-detail' && <LakeDetail key={lakeId} lakeId={lakeId} />}
         </Suspense>
       </main>
 

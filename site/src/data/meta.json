@@ -20,7 +20,8 @@
   "n_entries": 9
  },
  "helena": {
-  "generated_for_date": "2026-12-07",
-  "n_polygons": 494
+  "generated_for_date": "2026-12-08",
+  "n_polygons": 1226,
+  "radius_km": 150
  }
 }

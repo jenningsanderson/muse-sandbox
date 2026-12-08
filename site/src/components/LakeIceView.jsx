@@ -5,10 +5,9 @@ import layersData from '../data/helena_layers.json';
 import geoData from '../data/helena_geo.json';
 
 // Group order mirrors the Muse dashboard: most frozen first.
-// A polygon lands in the first group whose test it passes, so the 188
-// optical frozen-like polygons split as: 1 SAR candidate, then 187
-// optical frozen-like; SAR-uncertain drops from 150 to 81 once the
-// optical frozen-like ones are pulled out ahead of it.
+// A polygon lands in the first group whose test it passes: SAR frozen,
+// then SAR candidate, then optical frozen-like, then SAR-uncertain,
+// then open-like.
 const GROUPS = [
   { key: 'sar-frozen', label: 'SAR frozen', color: '#2b7de0' },
   { key: 'sar-candidate', label: 'SAR candidate', color: '#5aa9ff' },
@@ -122,7 +121,9 @@ export default function LakeIceView() {
     records.forEach((r) => {
       const layer = L.geoJSON(r.feature, { style: baseStyle(r) });
       layer.bindPopup(() => popupHtml(recordsRef.current.get(r.id) || r));
-      layer.on('click', () => setSelectedId(r.id));
+      layer.on('click', () => {
+        window.location.hash = `#/lake-ice/${r.id}`;
+      });
       layer.addTo(map);
       layerById.current.set(r.id, { layer, baseStyle: baseStyle(r) });
     });
@@ -138,12 +139,8 @@ export default function LakeIceView() {
   }, []);
 
   const focusRecord = (r) => {
-    setSelectedId(r.id);
-    const map = mapRef.current;
-    const entry = layerById.current.get(r.id);
-    if (!map || !entry) return;
-    map.flyToBounds(entry.layer.getBounds().pad(0.35), { duration: 0.8 });
-    entry.layer.openPopup();
+    // Row click opens the per-lake drill-down (series, charts, imagery).
+    window.location.hash = `#/lake-ice/${r.id}`;
   };
 
   useEffect(() => {
@@ -161,7 +158,7 @@ export default function LakeIceView() {
     <div className="lake-view">
       <h1>Helena Lake Ice</h1>
       <p className="lede">
-        Every Overture Maps base water polygon ≥ 10,000 m² within 100 km of Helena,
+        Every Overture Maps base water polygon ≥ 10,000 m² within 150 km of Helena,
         Montana. Sentinel-1 radar (SAR) backscatter is compared against each polygon's
         own October baseline — freeze shows as a step up in both VV and VH. Sentinel-2
         optical snow/ice is the cross-check; where the two disagree, smooth black ice

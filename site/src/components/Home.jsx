@@ -16,7 +16,7 @@ const cards = [
   {
     href: '#/lake-ice',
     title: 'Helena Lake Ice',
-    desc: 'Ice status of every Overture water polygon ≥ 10,000 m² within 100 km of Helena, MT — Sentinel-1 radar backscatter against each polygon\u2019s own October baseline, cross-checked with Sentinel-2 optical.',
+    desc: 'Ice status of every Overture water polygon ≥ 10,000 m² within 150 km of Helena, MT — Sentinel-1 radar backscatter against each polygon\u2019s own October baseline, cross-checked with Sentinel-2 optical.',
     meta: `${meta.helena.n_polygons} polygons · SAR data as of ${meta.helena.generated_for_date}`,
   },
 ];
