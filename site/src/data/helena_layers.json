@@ -4,7 +4,8 @@
  "radius_km": 150,
  "sources": {
   "sar": "snapshot_150km_min10000.json (pipeline_all.py Sentinel-1 RTC over the 150 km >=10,000 m2 set, no erosion; derived ratio_db/vv_iqr_db included in records)",
-  "optical": "optical_midsize (100 km, 367) + optical_annulus (100-150 km, 591) Sentinel-2 SCL+NDSI runs"
+  "optical": "optical_midsize (100 km, 367) + optical_annulus (100-150 km, 591) Sentinel-2 SCL+NDSI runs",
+  "landsat": "landsat.json (Planetary Computer landsat-c2-l2, Landsat 8/9, QA_PIXEL clear mask + NDSI + ST_B10 thermal, landsat_run.py)"
  },
  "sar": {
   "headline": {
@@ -27779,5 +27780,5188 @@
    "medium": 357,
    "low": 183
   }
+ },
+ "landsat": {
+  "nPolygons": 517,
+  "window": "2026-11-01 to 2026-12-09",
+  "evidenceRule": "usable scene: clear_pixel_count >= 3 and clear fraction >= 50% of polygon pixels (same rule as the Sentinel-2 optical layer); record = latest usable scene; ice-like = >=50% of clear px snow/ice-like",
+  "statusCounts": {
+   "ice-like": 118,
+   "open-like": 399
+  },
+  "nWithUsableScene": 517,
+  "nWithThermal": 508,
+  "records": [
+   {
+    "id": "fa067146-e117-3444-a979-00a84972af60",
+    "status": "ice-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 91.1,
+    "clearPct": 50.2,
+    "clearPx": 147618,
+    "stC": 10.26
+   },
+   {
+    "id": "b58db20d-f1be-3830-80bc-af161d71a08a",
+    "status": "ice-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 51.0,
+    "clearPct": 77.8,
+    "clearPx": 30468,
+    "stC": 12.1
+   },
+   {
+    "id": "292532c4-f889-3015-aa55-e3702131dd6b",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 23.6,
+    "clearPct": 66.8,
+    "clearPx": 23213,
+    "stC": 5.09
+   },
+   {
+    "id": "9c90dc0a-02a7-3c84-8ce1-4abfcfea65f5",
+    "status": "ice-like",
+    "date": "2026-12-05",
+    "satellite": "Landsat 9",
+    "snowIcePct": 91.0,
+    "clearPct": 89.3,
+    "clearPx": 14802,
+    "stC": 4.73
+   },
+   {
+    "id": "c02fdd8c-32c7-3773-b0d3-58dcd1358957",
+    "status": "open-like",
+    "date": "2026-12-05",
+    "satellite": "Landsat 9",
+    "snowIcePct": 0.4,
+    "clearPct": 65.6,
+    "clearPx": 9321,
+    "stC": 2.96
+   },
+   {
+    "id": "9738f639-ace6-34f7-acea-cc03276f888c",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 13.9,
+    "clearPct": 62.3,
+    "clearPx": 8199,
+    "stC": 10.89
+   },
+   {
+    "id": "6d2d52a8-b32a-3660-aeec-fa04438643d0",
+    "status": "open-like",
+    "date": "2026-12-05",
+    "satellite": "Landsat 9",
+    "snowIcePct": 33.0,
+    "clearPct": 92.4,
+    "clearPx": 8567,
+    "stC": 0.42
+   },
+   {
+    "id": "fe3c5662-51e0-32cd-97e6-74dc2bcbc21b",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 28.8,
+    "clearPct": 100.0,
+    "clearPx": 6962,
+    "stC": 13.54
+   },
+   {
+    "id": "e99aa990-dfa7-3872-aeb2-390b10b0eb80",
+    "status": "open-like",
+    "date": "2026-11-02",
+    "satellite": "Landsat 8",
+    "snowIcePct": 31.9,
+    "clearPct": 54.0,
+    "clearPx": 2542,
+    "stC": 7.2
+   },
+   {
+    "id": "f3cdf8ef-06f0-38a4-9c27-2ee78cca28c4",
+    "status": "open-like",
+    "date": "2026-11-04",
+    "satellite": "Landsat 8",
+    "snowIcePct": 37.5,
+    "clearPct": 100.0,
+    "clearPx": 3762,
+    "stC": 10.67
+   },
+   {
+    "id": "0b0ae9cf-913d-3239-b735-b130d07da56f",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 15.0,
+    "clearPct": 100.0,
+    "clearPx": 3429,
+    "stC": 12.16
+   },
+   {
+    "id": "2b5884e1-705f-3471-8def-e1700ce269fa",
+    "status": "ice-like",
+    "date": "2026-11-02",
+    "satellite": "Landsat 8",
+    "snowIcePct": 55.6,
+    "clearPct": 100.0,
+    "clearPx": 3341,
+    "stC": 9.19
+   },
+   {
+    "id": "59b58e9d-507a-302a-bb18-53a8b0f8272f",
+    "status": "open-like",
+    "date": "2026-11-02",
+    "satellite": "Landsat 8",
+    "snowIcePct": 15.6,
+    "clearPct": 100.0,
+    "clearPx": 3189,
+    "stC": 10.03
+   },
+   {
+    "id": "0fb0d39b-bae6-309d-b5e0-020a4b1dfc6b",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 1.0,
+    "clearPct": 94.6,
+    "clearPx": 5959,
+    "stC": 12.7
+   },
+   {
+    "id": "84b07968-156a-366e-820a-006b2faaa467",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 26.2,
+    "clearPct": 98.8,
+    "clearPx": 3034,
+    "stC": 13.14
+   },
+   {
+    "id": "e33eb2bf-cf25-3988-9b8e-a97393ea6ac2",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 43.6,
+    "clearPct": 100.0,
+    "clearPx": 3016,
+    "stC": 12.85
+   },
+   {
+    "id": "cd53a986-42be-3b79-923c-cbc1b93e3d73",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.1,
+    "clearPct": 100.0,
+    "clearPx": 5960,
+    "stC": 8.05
+   },
+   {
+    "id": "566cdca6-b2d4-330f-8140-1bf118d10295",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.3,
+    "clearPct": 64.4,
+    "clearPx": 2679,
+    "stC": 12.84
+   },
+   {
+    "id": "0322597e-5b5d-32fc-a2ad-91cb9b2f9d7b",
+    "status": "open-like",
+    "date": "2026-11-02",
+    "satellite": "Landsat 8",
+    "snowIcePct": 6.6,
+    "clearPct": 53.8,
+    "clearPx": 1312,
+    "stC": 9.82
+   },
+   {
+    "id": "45c9efbd-0c9f-3859-b98c-ba0fa916bfb4",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 26.7,
+    "clearPct": 100.0,
+    "clearPx": 2371,
+    "stC": 14.04
+   },
+   {
+    "id": "4c28be60-2ab4-35cf-88d2-0725b25b8142",
+    "status": "ice-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 64.7,
+    "clearPct": 100.0,
+    "clearPx": 2163,
+    "stC": 9.33
+   },
+   {
+    "id": "0bafef23-14ca-3c2a-be2a-564eed4e7ac7",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 24.7,
+    "clearPct": 50.0,
+    "clearPx": 2048,
+    "stC": 8.35
+   },
+   {
+    "id": "76eef9cd-f27b-3a78-920d-df2a1bfd7579",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 6.2,
+    "clearPct": 98.9,
+    "clearPx": 1946,
+    "stC": 12.98
+   },
+   {
+    "id": "9c70f451-9b9d-3eab-801a-873ae66d2927",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 6.2,
+    "clearPct": 97.7,
+    "clearPx": 1825,
+    "stC": 13.82
+   },
+   {
+    "id": "abf15031-a6bc-3e73-af4e-3769c71c4d93",
+    "status": "ice-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 57.0,
+    "clearPct": 100.0,
+    "clearPx": 1845,
+    "stC": 10.44
+   },
+   {
+    "id": "8a202145-6e16-36b7-9fb9-98105edfa77c",
+    "status": "ice-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 52.5,
+    "clearPct": 72.3,
+    "clearPx": 1822,
+    "stC": 10.02
+   },
+   {
+    "id": "6786af6f-4601-3818-b49b-a6005a843dbf",
+    "status": "ice-like",
+    "date": "2026-11-02",
+    "satellite": "Landsat 8",
+    "snowIcePct": 56.7,
+    "clearPct": 66.4,
+    "clearPx": 1070,
+    "stC": 4.51
+   },
+   {
+    "id": "1febaf50-834e-3da6-9bd5-cd2a4da0725d",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.1,
+    "clearPct": 75.1,
+    "clearPx": 1182,
+    "stC": 12.55
+   },
+   {
+    "id": "32ad2e38-910a-36bd-b098-832c8a8e1887",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 1.8,
+    "clearPct": 99.9,
+    "clearPx": 1469,
+    "stC": 9.71
+   },
+   {
+    "id": "bdf94332-29e3-368e-8e35-490d76e50ca5",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 66.3,
+    "clearPx": 1853,
+    "stC": 5.1
+   },
+   {
+    "id": "1d9bd9d2-a7ca-3eff-88d9-6d6a220a4050",
+    "status": "ice-like",
+    "date": "2026-11-02",
+    "satellite": "Landsat 8",
+    "snowIcePct": 66.4,
+    "clearPct": 83.0,
+    "clearPx": 1155,
+    "stC": 6.85
+   },
+   {
+    "id": "187cf35e-d7c8-3dc6-98e6-7edae8473819",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 5.5,
+    "clearPct": 85.1,
+    "clearPx": 2349,
+    "stC": 4.92
+   },
+   {
+    "id": "05eb3289-e57c-3e79-94a0-f108a8923da5",
+    "status": "ice-like",
+    "date": "2026-11-02",
+    "satellite": "Landsat 8",
+    "snowIcePct": 81.2,
+    "clearPct": 99.3,
+    "clearPx": 1332,
+    "stC": 6.88
+   },
+   {
+    "id": "7ea62429-4dad-3fdc-acc9-f18f7682e4f8",
+    "status": "ice-like",
+    "date": "2026-11-02",
+    "satellite": "Landsat 8",
+    "snowIcePct": 74.5,
+    "clearPct": 78.5,
+    "clearPx": 1031,
+    "stC": 5.04
+   },
+   {
+    "id": "9007c738-8cea-32af-8a73-4c0dc2110c23",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 1297,
+    "stC": 16.49
+   },
+   {
+    "id": "0f109b7b-1437-3901-8a12-2758566dc8f7",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 24.0,
+    "clearPct": 95.2,
+    "clearPx": 1236,
+    "stC": 13.34
+   },
+   {
+    "id": "4a37ba7e-6b5d-34d9-a3e3-d8e0553989ff",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 11.3,
+    "clearPct": 99.2,
+    "clearPx": 2411,
+    "stC": 14.19
+   },
+   {
+    "id": "9c3d6518-95b7-34c5-92c9-4bee48ada96e",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 2.3,
+    "clearPct": 100.0,
+    "clearPx": 2290,
+    "stC": 9.85
+   },
+   {
+    "id": "ccd5af4d-ab29-3ae1-b1a8-49de19224961",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.6,
+    "clearPct": 100.0,
+    "clearPx": 1126,
+    "stC": 13.42
+   },
+   {
+    "id": "675863e3-3a43-3430-84c5-960bb710d212",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.4,
+    "clearPct": 91.4,
+    "clearPx": 1014,
+    "stC": 10.11
+   },
+   {
+    "id": "0f3f45ff-a45e-308d-aa4c-b9df9b7f8092",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 2.2,
+    "clearPct": 100.0,
+    "clearPx": 995,
+    "stC": 9.95
+   },
+   {
+    "id": "430e3f34-1b8c-347c-b885-1db8f4b185c9",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 2.3,
+    "clearPct": 100.0,
+    "clearPx": 1938,
+    "stC": 11.19
+   },
+   {
+    "id": "061dec2b-9884-3f81-9d85-49de1fc3d8ae",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.8,
+    "clearPct": 88.4,
+    "clearPx": 857,
+    "stC": 13.3
+   },
+   {
+    "id": "af420c45-ebc6-395c-885f-1c9fadfdcd97",
+    "status": "ice-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 64.5,
+    "clearPct": 100.0,
+    "clearPx": 912,
+    "stC": 7.45
+   },
+   {
+    "id": "df97e05b-85e9-3b23-9523-1b9f6896eb13",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 8.6,
+    "clearPct": 100.0,
+    "clearPx": 894,
+    "stC": 11.98
+   },
+   {
+    "id": "10ae9db1-959d-399b-a32d-b4b2d9be92f3",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 854,
+    "stC": 14.95
+   },
+   {
+    "id": "7977d32c-82fa-36ae-bedb-56660f8abdfd",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 2.2,
+    "clearPct": 100.0,
+    "clearPx": 805,
+    "stC": 13.96
+   },
+   {
+    "id": "629b687e-3856-3b7f-a9a6-a86cc7768ef3",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 69.5,
+    "clearPx": 796,
+    "stC": 14.52
+   },
+   {
+    "id": "668dab2b-76c6-3c2d-b42c-86b8f5ac8c63",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 4.9,
+    "clearPct": 50.0,
+    "clearPx": 759,
+    "stC": 14.4
+   },
+   {
+    "id": "5498cd8e-a6b9-382f-a5a4-c08449d23902",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 7.7,
+    "clearPct": 100.0,
+    "clearPx": 712,
+    "stC": 9.12
+   },
+   {
+    "id": "ce375d32-2593-3a78-bbec-fd736c2154c9",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 695,
+    "stC": 14.31
+   },
+   {
+    "id": "d5949bfa-4854-374c-97e1-d39e83c39f01",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 669,
+    "stC": 14.75
+   },
+   {
+    "id": "6ddfe5be-ac56-317c-ab23-b5901428abb8",
+    "status": "ice-like",
+    "date": "2026-11-02",
+    "satellite": "Landsat 8",
+    "snowIcePct": 71.1,
+    "clearPct": 100.0,
+    "clearPx": 603,
+    "stC": 4.47
+   },
+   {
+    "id": "aa293002-1c86-3f4c-9dd9-5879f0430da6",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 3.0,
+    "clearPct": 50.0,
+    "clearPx": 605,
+    "stC": 14.0
+   },
+   {
+    "id": "455ee859-5830-3fa0-a31b-511c6dfd4508",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 546,
+    "stC": 16.29
+   },
+   {
+    "id": "1e8059ed-8529-3267-8432-f67af25f555b",
+    "status": "ice-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 51.3,
+    "clearPct": 100.0,
+    "clearPx": 526,
+    "stC": 12.39
+   },
+   {
+    "id": "82538a49-9749-37a9-ae9e-5a1086f52a0d",
+    "status": "ice-like",
+    "date": "2026-12-05",
+    "satellite": "Landsat 9",
+    "snowIcePct": 99.8,
+    "clearPct": 100.0,
+    "clearPx": 519,
+    "stC": -2.45
+   },
+   {
+    "id": "6bafaaa6-84aa-32c8-9164-d47f92f078a0",
+    "status": "open-like",
+    "date": "2026-11-02",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.6,
+    "clearPct": 97.5,
+    "clearPx": 462,
+    "stC": 8.31
+   },
+   {
+    "id": "7cb683cc-3c51-303a-8c1f-ac29d5d57776",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 68.8,
+    "clearPx": 335,
+    "stC": 11.56
+   },
+   {
+    "id": "cb4bfa1d-8ad9-3466-9818-0d1b23402962",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 83.3,
+    "clearPx": 384,
+    "stC": 11.74
+   },
+   {
+    "id": "25851f67-b782-397a-a617-958917820d31",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 2.7,
+    "clearPct": 50.0,
+    "clearPx": 450,
+    "stC": 17.56
+   },
+   {
+    "id": "1594ecc0-c4b8-308c-a41a-3925718d7ad2",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 429,
+    "stC": 14.84
+   },
+   {
+    "id": "ace4b4f1-a856-3bcc-b351-b3d391441eaa",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 425,
+    "stC": 7.07
+   },
+   {
+    "id": "151e66a1-adb3-36e5-842c-83e0c3f138d5",
+    "status": "open-like",
+    "date": "2026-11-02",
+    "satellite": "Landsat 8",
+    "snowIcePct": 14.5,
+    "clearPct": 62.4,
+    "clearPx": 256,
+    "stC": 6.66
+   },
+   {
+    "id": "ec5c9006-efe6-3ee0-ae0f-91ff9de85eb9",
+    "status": "ice-like",
+    "date": "2026-11-02",
+    "satellite": "Landsat 8",
+    "snowIcePct": 82.5,
+    "clearPct": 76.8,
+    "clearPx": 314,
+    "stC": 2.21
+   },
+   {
+    "id": "2fc7c44b-aaa6-3814-8db2-e552501214be",
+    "status": "open-like",
+    "date": "2026-11-02",
+    "satellite": "Landsat 8",
+    "snowIcePct": 17.9,
+    "clearPct": 100.0,
+    "clearPx": 403,
+    "stC": 9.75
+   },
+   {
+    "id": "f3d052a2-f2ec-39de-b23f-5eee2bd8379b",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 419,
+    "stC": 15.38
+   },
+   {
+    "id": "b85de0a2-35c5-32bb-a434-a328b02be4e8",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 388,
+    "stC": 15.17
+   },
+   {
+    "id": "2ce3e7fd-62b4-3149-939a-1f0c45c046a1",
+    "status": "ice-like",
+    "date": "2026-11-04",
+    "satellite": "Landsat 8",
+    "snowIcePct": 60.1,
+    "clearPct": 100.0,
+    "clearPx": 371,
+    "stC": 6.45
+   },
+   {
+    "id": "3941d9a2-c500-3232-850c-b84a5bb873ee",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 361,
+    "stC": 14.85
+   },
+   {
+    "id": "2172f93c-dd7f-3606-a0c0-8c49f7a36b8d",
+    "status": "ice-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 61.0,
+    "clearPct": 50.0,
+    "clearPx": 341,
+    "stC": 8.75
+   },
+   {
+    "id": "24b8ac6c-617c-3e4e-a0d2-37dd27b47411",
+    "status": "ice-like",
+    "date": "2026-11-04",
+    "satellite": "Landsat 8",
+    "snowIcePct": 82.4,
+    "clearPct": 100.0,
+    "clearPx": 319,
+    "stC": 6.01
+   },
+   {
+    "id": "8cdb31b8-b7a1-391a-acd5-da06cb329418",
+    "status": "open-like",
+    "date": "2026-11-04",
+    "satellite": "Landsat 8",
+    "snowIcePct": 39.2,
+    "clearPct": 99.7,
+    "clearPx": 311,
+    "stC": 7.94
+   },
+   {
+    "id": "b8b07462-8c80-37f3-ac35-473311fb7875",
+    "status": "open-like",
+    "date": "2026-11-02",
+    "satellite": "Landsat 8",
+    "snowIcePct": 39.1,
+    "clearPct": 97.1,
+    "clearPx": 299,
+    "stC": 5.43
+   },
+   {
+    "id": "44216ad6-5fcf-3ba5-8370-ddc7461d1ea4",
+    "status": "ice-like",
+    "date": "2026-11-02",
+    "satellite": "Landsat 8",
+    "snowIcePct": 86.2,
+    "clearPct": 92.0,
+    "clearPx": 240,
+    "stC": 4.22
+   },
+   {
+    "id": "91c28543-4901-3c0f-9986-f8f306d04bdc",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 259,
+    "stC": 10.98
+   },
+   {
+    "id": "4c444389-4c80-36ce-8105-8a276f55088c",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 252,
+    "stC": 14.77
+   },
+   {
+    "id": "34255eb5-28c0-3b07-9c91-5e39e242aa5c",
+    "status": "open-like",
+    "date": "2026-11-02",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 246,
+    "stC": 11.36
+   },
+   {
+    "id": "06e0f3f1-0215-3144-8ec6-6f951e19ba64",
+    "status": "open-like",
+    "date": "2026-11-02",
+    "satellite": "Landsat 8",
+    "snowIcePct": 23.8,
+    "clearPct": 62.4,
+    "clearPx": 151,
+    "stC": 5.48
+   },
+   {
+    "id": "207208be-51d8-3cff-8a05-137a9908afb8",
+    "status": "open-like",
+    "date": "2026-11-02",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 239,
+    "stC": 6.26
+   },
+   {
+    "id": "6f4baafa-902a-3c07-99e8-071887cec570",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 52.2,
+    "clearPx": 120,
+    "stC": 12.36
+   },
+   {
+    "id": "74047a8f-2475-3c72-a71d-d10087501d9a",
+    "status": "open-like",
+    "date": "2026-11-02",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 234,
+    "stC": 7.84
+   },
+   {
+    "id": "206e44f3-dd6d-39aa-9c1a-ef46b3c2259d",
+    "status": "ice-like",
+    "date": "2026-12-05",
+    "satellite": "Landsat 9",
+    "snowIcePct": 100.0,
+    "clearPct": 73.2,
+    "clearPx": 167,
+    "stC": -6.66
+   },
+   {
+    "id": "9b45a10a-7a24-3d9f-a55a-8c80c0c4820f",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 18.7,
+    "clearPct": 100.0,
+    "clearPx": 209,
+    "stC": 12.29
+   },
+   {
+    "id": "05dcb078-9b2c-30e2-932a-c8ffcdc89d93",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 22.9,
+    "clearPct": 100.0,
+    "clearPx": 201,
+    "stC": 13.48
+   },
+   {
+    "id": "8eaa58a3-0ac9-303d-b502-375c7d686880",
+    "status": "ice-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 73.3,
+    "clearPct": 100.0,
+    "clearPx": 191,
+    "stC": 10.23
+   },
+   {
+    "id": "90a3c989-4c22-32d0-a70c-035eacd9d341",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 43.5,
+    "clearPct": 100.0,
+    "clearPx": 193,
+    "stC": 14.05
+   },
+   {
+    "id": "f77afbd6-3567-3cc1-8e5b-1ba4a301d2c8",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 187,
+    "stC": 13.25
+   },
+   {
+    "id": "eefd266a-380c-3186-aae9-afbe1a3cc33d",
+    "status": "ice-like",
+    "date": "2026-12-05",
+    "satellite": "Landsat 9",
+    "snowIcePct": 95.2,
+    "clearPct": 50.0,
+    "clearPx": 186,
+    "stC": 0.21
+   },
+   {
+    "id": "b559bfee-494b-371b-90e1-9e46b57c1a2b",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 10.6,
+    "clearPct": 50.0,
+    "clearPx": 189,
+    "stC": 4.06
+   },
+   {
+    "id": "e10c0fc0-ef03-3ac3-a72a-d03e8574481d",
+    "status": "ice-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 82.2,
+    "clearPct": 100.0,
+    "clearPx": 180,
+    "stC": 10.13
+   },
+   {
+    "id": "edbed69d-7f1a-3b24-9379-3aecbcd036ad",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 176,
+    "stC": 17.33
+   },
+   {
+    "id": "2080b49a-b18e-3571-b1ab-db531a26fb8c",
+    "status": "ice-like",
+    "date": "2026-12-05",
+    "satellite": "Landsat 9",
+    "snowIcePct": 89.4,
+    "clearPct": 99.4,
+    "clearPx": 170,
+    "stC": -3.18
+   },
+   {
+    "id": "c7029e54-e547-3b7c-8c6c-7776b09101a1",
+    "status": "ice-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 51.6,
+    "clearPct": 62.4,
+    "clearPx": 186,
+    "stC": 11.29
+   },
+   {
+    "id": "dc7e2786-b72e-32d8-b6e4-66143b687aca",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 37.9,
+    "clearPct": 100.0,
+    "clearPx": 290,
+    "stC": 11.59
+   },
+   {
+    "id": "24635525-c55f-3f67-af16-658145181d5f",
+    "status": "ice-like",
+    "date": "2026-11-04",
+    "satellite": "Landsat 8",
+    "snowIcePct": 56.8,
+    "clearPct": 100.0,
+    "clearPx": 146,
+    "stC": 4.63
+   },
+   {
+    "id": "f9bf88a3-231e-3051-8a71-e6ce2b750f9f",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 45.3,
+    "clearPct": 100.0,
+    "clearPx": 139,
+    "stC": 10.97
+   },
+   {
+    "id": "d9e82f95-ee54-3d61-b718-8f719dc027e1",
+    "status": "ice-like",
+    "date": "2026-12-05",
+    "satellite": "Landsat 9",
+    "snowIcePct": 97.4,
+    "clearPct": 55.7,
+    "clearPx": 78,
+    "stC": -10.45
+   },
+   {
+    "id": "edd21a3e-a72f-3ff4-aae5-b0629a51554b",
+    "status": "ice-like",
+    "date": "2026-11-02",
+    "satellite": "Landsat 8",
+    "snowIcePct": 73.7,
+    "clearPct": 100.0,
+    "clearPx": 137,
+    "stC": 5.75
+   },
+   {
+    "id": "8aba050c-b5cc-35d2-a5ed-4c1720b6711e",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 21.3,
+    "clearPct": 100.0,
+    "clearPx": 258,
+    "stC": 10.91
+   },
+   {
+    "id": "ddc74b1b-c5e9-3774-b5b1-b30b24741dfb",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 40.5,
+    "clearPct": 100.0,
+    "clearPx": 264,
+    "stC": 13.37
+   },
+   {
+    "id": "b8b09f9d-b13a-3a16-bb0a-0aa8e10e08d4",
+    "status": "open-like",
+    "date": "2026-11-02",
+    "satellite": "Landsat 8",
+    "snowIcePct": 47.2,
+    "clearPct": 100.0,
+    "clearPx": 127,
+    "stC": 8.21
+   },
+   {
+    "id": "c6c9d702-14b6-341f-b708-f3fe3ef5c6e1",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 19.6,
+    "clearPct": 100.0,
+    "clearPx": 250,
+    "stC": 12.22
+   },
+   {
+    "id": "aedf4808-f04b-3e97-8a0f-10745f96bc45",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 39.0,
+    "clearPct": 100.0,
+    "clearPx": 123,
+    "stC": 11.46
+   },
+   {
+    "id": "72357d6e-a69d-3128-b29a-7846b6986295",
+    "status": "ice-like",
+    "date": "2026-12-05",
+    "satellite": "Landsat 9",
+    "snowIcePct": 87.3,
+    "clearPct": 100.0,
+    "clearPx": 126,
+    "stC": -3.34
+   },
+   {
+    "id": "8064265c-7d02-3e9a-958f-dee7e4170406",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 27.2,
+    "clearPct": 100.0,
+    "clearPx": 125,
+    "stC": 12.78
+   },
+   {
+    "id": "a423c502-90a7-322c-84b6-f12ff960baed",
+    "status": "ice-like",
+    "date": "2026-12-05",
+    "satellite": "Landsat 9",
+    "snowIcePct": 100.0,
+    "clearPct": 100.0,
+    "clearPx": 124,
+    "stC": -3.66
+   },
+   {
+    "id": "78dc65a1-e9c7-3c6f-a84b-a2c40700fb27",
+    "status": "open-like",
+    "date": "2026-11-02",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 63.7,
+    "clearPx": 79,
+    "stC": 6.13
+   },
+   {
+    "id": "c3a8e8b9-bca6-3a20-910d-b001f15a83a8",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 236,
+    "stC": 14.73
+   },
+   {
+    "id": "bcaec01b-1b0a-3f7e-95cc-853f5de3907c",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 50.0,
+    "clearPx": 116,
+    "stC": 16.8
+   },
+   {
+    "id": "7e3babbf-90f2-386f-bf66-9014300fc122",
+    "status": "open-like",
+    "date": "2026-11-04",
+    "satellite": "Landsat 8",
+    "snowIcePct": 20.0,
+    "clearPct": 50.0,
+    "clearPx": 110,
+    "stC": 10.03
+   },
+   {
+    "id": "fec6af07-322c-3ffd-b634-ea041bdf22db",
+    "status": "open-like",
+    "date": "2026-11-02",
+    "satellite": "Landsat 8",
+    "snowIcePct": 7.1,
+    "clearPct": 100.0,
+    "clearPx": 113,
+    "stC": 6.29
+   },
+   {
+    "id": "3dda2981-0d06-3cf6-b5c0-4fab96641653",
+    "status": "open-like",
+    "date": "2026-12-05",
+    "satellite": "Landsat 9",
+    "snowIcePct": 33.3,
+    "clearPct": 100.0,
+    "clearPx": 108,
+    "stC": 4.37
+   },
+   {
+    "id": "34ef4649-2f5d-327a-ba52-f26401597bc1",
+    "status": "ice-like",
+    "date": "2026-12-05",
+    "satellite": "Landsat 9",
+    "snowIcePct": 68.4,
+    "clearPct": 88.8,
+    "clearPx": 95,
+    "stC": -12.53
+   },
+   {
+    "id": "d79b07a7-89a0-3251-98b1-392ed92b9bda",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 24.1,
+    "clearPct": 100.0,
+    "clearPx": 108,
+    "stC": 9.8
+   },
+   {
+    "id": "e3af80f5-a368-362f-9cea-3de857955820",
+    "status": "open-like",
+    "date": "2026-11-02",
+    "satellite": "Landsat 8",
+    "snowIcePct": 49.0,
+    "clearPct": 100.0,
+    "clearPx": 104,
+    "stC": 4.73
+   },
+   {
+    "id": "057ca845-4d82-336d-97fe-1024c5e84447",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 52.4,
+    "clearPx": 108,
+    "stC": 11.47
+   },
+   {
+    "id": "b074b60a-df8b-3927-8714-871b7a6fc379",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 103,
+    "stC": 15.6
+   },
+   {
+    "id": "6f08d5e9-edb6-37e1-9cf4-82386476efc2",
+    "status": "open-like",
+    "date": "2026-11-02",
+    "satellite": "Landsat 8",
+    "snowIcePct": 10.4,
+    "clearPct": 96.0,
+    "clearPx": 96,
+    "stC": 7.37
+   },
+   {
+    "id": "eb3d634f-6f9b-3983-b488-5a3bc64895ab",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 1.0,
+    "clearPct": 100.0,
+    "clearPx": 96,
+    "stC": 14.72
+   },
+   {
+    "id": "3d28a504-6ece-383f-b526-bc8d53c22b35",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 97,
+    "stC": 15.09
+   },
+   {
+    "id": "b007c636-8bda-3368-8587-53d4bc90ab1c",
+    "status": "ice-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 50.0,
+    "clearPct": 100.0,
+    "clearPx": 98,
+    "stC": 12.97
+   },
+   {
+    "id": "5ff4cf42-9eb2-3ac7-84a7-9746feace1a6",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 94,
+    "stC": 15.71
+   },
+   {
+    "id": "44495397-8edd-3910-94e8-7e20ef2ad33f",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 16.1,
+    "clearPct": 100.0,
+    "clearPx": 93,
+    "stC": 15.56
+   },
+   {
+    "id": "cd49f8fa-b095-39b1-ae8b-7daf860d2d83",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 38.3,
+    "clearPct": 100.0,
+    "clearPx": 94,
+    "stC": 11.92
+   },
+   {
+    "id": "09ba7212-1c5b-3aca-82a7-f35d16b4c14a",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 90,
+    "stC": 9.72
+   },
+   {
+    "id": "4a7200ca-e16e-3837-bda6-7797ae8e4668",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 91,
+    "stC": 11.16
+   },
+   {
+    "id": "71c64766-fb8f-3b52-8636-59bbad9fc6af",
+    "status": "open-like",
+    "date": "2026-11-04",
+    "satellite": "Landsat 8",
+    "snowIcePct": 22.6,
+    "clearPct": 100.0,
+    "clearPx": 93,
+    "stC": 10.63
+   },
+   {
+    "id": "c001b04f-1d4f-3653-9fef-0a5901fc6b3b",
+    "status": "ice-like",
+    "date": "2026-12-05",
+    "satellite": "Landsat 9",
+    "snowIcePct": 93.1,
+    "clearPct": 50.0,
+    "clearPx": 87,
+    "stC": -13.46
+   },
+   {
+    "id": "55cfeb3c-6bfb-302d-b5a1-4aa4fb1e3d63",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 3.4,
+    "clearPct": 100.0,
+    "clearPx": 178,
+    "stC": 11.08
+   },
+   {
+    "id": "df92ec8a-27bd-35f3-97a8-369a350ba31f",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 3.4,
+    "clearPct": 50.0,
+    "clearPx": 88,
+    "stC": 15.87
+   },
+   {
+    "id": "cfbe72b7-8b08-36e6-8bea-338f9cb6f965",
+    "status": "open-like",
+    "date": "2026-11-02",
+    "satellite": "Landsat 8",
+    "snowIcePct": 13.1,
+    "clearPct": 100.0,
+    "clearPx": 84,
+    "stC": 7.68
+   },
+   {
+    "id": "da35902e-c78c-3e22-a535-a69d352dabd6",
+    "status": "ice-like",
+    "date": "2026-11-04",
+    "satellite": "Landsat 8",
+    "snowIcePct": 59.0,
+    "clearPct": 100.0,
+    "clearPx": 83,
+    "stC": 7.77
+   },
+   {
+    "id": "1d68f5dd-f550-3710-b544-a9f7b8bb5b8f",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 164,
+    "stC": 6.89
+   },
+   {
+    "id": "4c61d271-72e1-3396-b0fb-25acbf549647",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 162,
+    "stC": 10.76
+   },
+   {
+    "id": "0575ae8e-8e8e-3409-b921-d37830585430",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 1.3,
+    "clearPct": 100.0,
+    "clearPx": 77,
+    "stC": 10.24
+   },
+   {
+    "id": "37c4afb9-7fdb-3d52-a5c3-390f160e3106",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 81,
+    "stC": 11.08
+   },
+   {
+    "id": "4755e5c2-f837-3768-85b5-e6f4b10e9be3",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 14.8,
+    "clearPct": 100.0,
+    "clearPx": 81,
+    "stC": 12.57
+   },
+   {
+    "id": "6753efe5-3f55-39a4-b298-d9f24cbd9f04",
+    "status": "open-like",
+    "date": "2026-11-02",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 80,
+    "stC": 9.23
+   },
+   {
+    "id": "c4e0ac2c-16ad-3435-92f8-405573b3b200",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 50.0,
+    "clearPx": 76,
+    "stC": 10.02
+   },
+   {
+    "id": "48b5c9da-fc2e-364c-b4e5-b0efdfe94e82",
+    "status": "ice-like",
+    "date": "2026-12-05",
+    "satellite": "Landsat 9",
+    "snowIcePct": 100.0,
+    "clearPct": 50.0,
+    "clearPx": 77,
+    "stC": -13.75
+   },
+   {
+    "id": "547f5fa8-5226-3ff9-9b53-4d38948ed985",
+    "status": "ice-like",
+    "date": "2026-11-02",
+    "satellite": "Landsat 8",
+    "snowIcePct": 69.2,
+    "clearPct": 100.0,
+    "clearPx": 78,
+    "stC": 5.73
+   },
+   {
+    "id": "64686671-8e4a-3799-a293-2a90d6c3455f",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 73,
+    "stC": 16.03
+   },
+   {
+    "id": "0b3dcb7c-a17f-3867-a493-ce4901d336f8",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 34.2,
+    "clearPct": 100.0,
+    "clearPx": 73,
+    "stC": 14.85
+   },
+   {
+    "id": "836b356c-d724-3c2c-8989-452581fd95a1",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 72,
+    "stC": 8.35
+   },
+   {
+    "id": "6d307bb8-6590-3b68-8990-38acb708a3ef",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 50.0,
+    "clearPx": 75,
+    "stC": 14.74
+   },
+   {
+    "id": "9a97e3c6-2d71-3f90-8736-640e3c06c62a",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 71,
+    "stC": 11.4
+   },
+   {
+    "id": "a50e18ea-d024-30a0-bce4-6ed2076660df",
+    "status": "ice-like",
+    "date": "2026-11-04",
+    "satellite": "Landsat 8",
+    "snowIcePct": 89.6,
+    "clearPct": 96.0,
+    "clearPx": 144,
+    "stC": 0.65
+   },
+   {
+    "id": "22c27eeb-8400-3e9d-ab86-663a87a3dc98",
+    "status": "open-like",
+    "date": "2026-12-05",
+    "satellite": "Landsat 9",
+    "snowIcePct": 0.0,
+    "clearPct": 70.0,
+    "clearPx": 49,
+    "stC": -2.41
+   },
+   {
+    "id": "7fbe3e6a-ca92-3f45-8f7b-80c1d3bcccdb",
+    "status": "ice-like",
+    "date": "2026-11-04",
+    "satellite": "Landsat 8",
+    "snowIcePct": 51.4,
+    "clearPct": 50.0,
+    "clearPx": 72,
+    "stC": 8.33
+   },
+   {
+    "id": "d426c9b7-2225-3986-95e1-aef60bc46032",
+    "status": "ice-like",
+    "date": "2026-11-04",
+    "satellite": "Landsat 8",
+    "snowIcePct": 82.1,
+    "clearPct": 94.4,
+    "clearPx": 67,
+    "stC": -2.35
+   },
+   {
+    "id": "2ef16f1e-1b7c-35db-9f81-e59c18a0a9bf",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 36.8,
+    "clearPct": 100.0,
+    "clearPx": 68,
+    "stC": 11.71
+   },
+   {
+    "id": "72cc793c-dc17-3665-b3e9-ca42c4ed7b65",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 30.8,
+    "clearPct": 50.0,
+    "clearPx": 65,
+    "stC": 13.23
+   },
+   {
+    "id": "93196b07-335b-3867-b8f7-9b6571f8ac34",
+    "status": "open-like",
+    "date": "2026-11-02",
+    "satellite": "Landsat 8",
+    "snowIcePct": 30.9,
+    "clearPct": 100.0,
+    "clearPx": 68,
+    "stC": 10.03
+   },
+   {
+    "id": "202b3066-b5fe-34cc-9900-88d4376ca18d",
+    "status": "ice-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 53.5,
+    "clearPct": 100.0,
+    "clearPx": 71,
+    "stC": 11.89
+   },
+   {
+    "id": "8aaae459-af57-336f-9b0c-90bf2bd43184",
+    "status": "open-like",
+    "date": "2026-11-02",
+    "satellite": "Landsat 8",
+    "snowIcePct": 4.5,
+    "clearPct": 100.0,
+    "clearPx": 66,
+    "stC": 7.16
+   },
+   {
+    "id": "556d62c6-ce86-3bf0-8ae3-765b62851a25",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 68,
+    "stC": 13.18
+   },
+   {
+    "id": "5a908f76-216c-3611-9735-c992bfd1572d",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 50.0,
+    "clearPx": 64,
+    "stC": 15.89
+   },
+   {
+    "id": "95cfa057-30ce-39fa-876d-ff25ca7d9f96",
+    "status": "open-like",
+    "date": "2026-11-02",
+    "satellite": "Landsat 8",
+    "snowIcePct": 14.7,
+    "clearPct": 100.0,
+    "clearPx": 68,
+    "stC": 10.45
+   },
+   {
+    "id": "62a26b31-7b7f-3959-8613-a10f37e3d3dc",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 65,
+    "stC": 17.07
+   },
+   {
+    "id": "2ded2157-679d-36de-bf61-bda97a558e5e",
+    "status": "ice-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 52.3,
+    "clearPct": 100.0,
+    "clearPx": 65,
+    "stC": 12.2
+   },
+   {
+    "id": "1035a337-4307-3fb3-ba10-7b862e32ac79",
+    "status": "open-like",
+    "date": "2026-11-02",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 65,
+    "stC": 8.45
+   },
+   {
+    "id": "df0f4cdf-7cac-3479-90c1-490adb1d4727",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 6.2,
+    "clearPct": 100.0,
+    "clearPx": 64,
+    "stC": 14.99
+   },
+   {
+    "id": "0623f8f3-5cb3-3154-a7b7-d6a7c0451012",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 55,
+    "stC": 15.14
+   },
+   {
+    "id": "6014d2aa-1651-34d7-a7fa-b910a933ce64",
+    "status": "ice-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 60.7,
+    "clearPct": 100.0,
+    "clearPx": 61,
+    "stC": 12.38
+   },
+   {
+    "id": "260f0759-710a-39a5-b824-f3f16f57da01",
+    "status": "ice-like",
+    "date": "2026-12-05",
+    "satellite": "Landsat 9",
+    "snowIcePct": 100.0,
+    "clearPct": 50.0,
+    "clearPx": 63,
+    "stC": -14.42
+   },
+   {
+    "id": "913e7d48-4e0a-3d87-a2b9-b3e3b539f0a0",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 9.7,
+    "clearPct": 50.0,
+    "clearPx": 62,
+    "stC": 19.31
+   },
+   {
+    "id": "a1e8310c-cb0c-3164-9808-fd69d1477185",
+    "status": "ice-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 56.2,
+    "clearPct": 50.0,
+    "clearPx": 64,
+    "stC": 6.11
+   },
+   {
+    "id": "0473ce38-1a06-339d-a56a-31e48972cda8",
+    "status": "open-like",
+    "date": "2026-11-02",
+    "satellite": "Landsat 8",
+    "snowIcePct": 23.8,
+    "clearPct": 100.0,
+    "clearPx": 63,
+    "stC": 6.0
+   },
+   {
+    "id": "2540578c-1cc3-3045-8428-01a693bdf7e5",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 66,
+    "stC": 13.42
+   },
+   {
+    "id": "8c34fbb8-3a5a-39a6-bb60-f362379d9457",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 59,
+    "stC": 9.59
+   },
+   {
+    "id": "4fc37560-9dce-39d0-9c98-dd3594644fcd",
+    "status": "ice-like",
+    "date": "2026-11-04",
+    "satellite": "Landsat 8",
+    "snowIcePct": 100.0,
+    "clearPct": 95.1,
+    "clearPx": 58,
+    "stC": -1.0
+   },
+   {
+    "id": "dac541ce-90c2-3b3d-9d6e-259d78e53c36",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 61,
+    "stC": 15.76
+   },
+   {
+    "id": "95dd078c-b7e3-305c-979a-ef6bf1ab23b8",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 5.0,
+    "clearPct": 100.0,
+    "clearPx": 60,
+    "stC": 12.29
+   },
+   {
+    "id": "11673ebe-07e2-348d-ab4c-8c3a70763f3b",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 60,
+    "stC": 11.44
+   },
+   {
+    "id": "c465db05-806d-3f3c-b7e1-0c6e25eacf5d",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 42.9,
+    "clearPct": 50.0,
+    "clearPx": 56,
+    "stC": 12.96
+   },
+   {
+    "id": "a3fed2da-c824-328e-8eee-e5b61cb48cef",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 50.0,
+    "clearPx": 60,
+    "stC": 10.36
+   },
+   {
+    "id": "bfbc2695-303f-399b-b166-961abf9d871e",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 50.0,
+    "clearPx": 58,
+    "stC": 14.92
+   },
+   {
+    "id": "497f67d9-2150-3205-b5e1-51fb2523769d",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 57,
+    "stC": 6.49
+   },
+   {
+    "id": "48d9dfea-e594-3990-959a-3e160ed93db6",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 53,
+    "stC": 14.24
+   },
+   {
+    "id": "b0dc4f12-a989-3f2d-9b11-9326df3e3704",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 58,
+    "stC": 11.11
+   },
+   {
+    "id": "dfe4b99f-64b1-38b6-86c5-98b7a13130ad",
+    "status": "open-like",
+    "date": "2026-11-04",
+    "satellite": "Landsat 8",
+    "snowIcePct": 39.3,
+    "clearPct": 100.0,
+    "clearPx": 56,
+    "stC": 6.18
+   },
+   {
+    "id": "7b282779-dd02-3c92-8707-78a1df5cec43",
+    "status": "ice-like",
+    "date": "2026-12-05",
+    "satellite": "Landsat 9",
+    "snowIcePct": 100.0,
+    "clearPct": 100.0,
+    "clearPx": 53,
+    "stC": -9.39
+   },
+   {
+    "id": "dafcac4f-aae0-3d34-bebc-6bfe9917cdbf",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 60.8,
+    "clearPx": 31,
+    "stC": 13.01
+   },
+   {
+    "id": "01f4cc01-2ac6-3c4a-a98a-b75abaf70154",
+    "status": "ice-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 53.1,
+    "clearPct": 50.0,
+    "clearPx": 49,
+    "stC": 12.5
+   },
+   {
+    "id": "de9e3094-3e8d-39ba-b4dc-0ea7db657cb1",
+    "status": "ice-like",
+    "date": "2026-12-05",
+    "satellite": "Landsat 9",
+    "snowIcePct": 78.0,
+    "clearPct": 100.0,
+    "clearPx": 50,
+    "stC": -2.15
+   },
+   {
+    "id": "ca0ead1e-932b-3c72-bbb1-f974bc45ecc7",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 50,
+    "stC": 15.73
+   },
+   {
+    "id": "68aba3a7-76cc-33f2-bbab-e34236ea9037",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 43.4,
+    "clearPct": 100.0,
+    "clearPx": 53,
+    "stC": 13.25
+   },
+   {
+    "id": "83d12b3f-7190-3c01-9b86-ddfba4d8a06e",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 54,
+    "stC": 17.72
+   },
+   {
+    "id": "eabf6563-ddd5-3662-be17-25b781927251",
+    "status": "open-like",
+    "date": "2026-11-02",
+    "satellite": "Landsat 8",
+    "snowIcePct": 37.7,
+    "clearPct": 100.0,
+    "clearPx": 53,
+    "stC": 8.84
+   },
+   {
+    "id": "773a2781-33bc-35b0-aeed-9ba350f0594d",
+    "status": "ice-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 64.0,
+    "clearPct": 100.0,
+    "clearPx": 50,
+    "stC": 4.81
+   },
+   {
+    "id": "7e994ce5-c03b-3fbf-8d0c-54930bd1dfe3",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 49,
+    "stC": 13.21
+   },
+   {
+    "id": "1c517723-0d48-391d-a394-e88ecaac2b02",
+    "status": "open-like",
+    "date": "2026-11-02",
+    "satellite": "Landsat 8",
+    "snowIcePct": 2.4,
+    "clearPct": 89.4,
+    "clearPx": 42,
+    "stC": 4.03
+   },
+   {
+    "id": "6b4a8bf9-35f0-30c4-88c4-7244c6c588cd",
+    "status": "ice-like",
+    "date": "2026-12-05",
+    "satellite": "Landsat 9",
+    "snowIcePct": 96.2,
+    "clearPct": 100.0,
+    "clearPx": 52,
+    "stC": -2.27
+   },
+   {
+    "id": "4c6d2b9d-ee4d-3325-950d-e23dc7933418",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 10.4,
+    "clearPct": 100.0,
+    "clearPx": 48,
+    "stC": 12.95
+   },
+   {
+    "id": "877e36bc-1261-3a7e-8e83-3c7316b5856e",
+    "status": "ice-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 57.1,
+    "clearPct": 50.0,
+    "clearPx": 42,
+    "stC": 13.17
+   },
+   {
+    "id": "338456f1-6841-3a55-97c2-7b3a5cd0f2c4",
+    "status": "open-like",
+    "date": "2026-11-02",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 45,
+    "stC": 3.9
+   },
+   {
+    "id": "c6c9773c-6ded-3845-8085-aeaa9d1b8816",
+    "status": "open-like",
+    "date": "2026-11-02",
+    "satellite": "Landsat 8",
+    "snowIcePct": 14.0,
+    "clearPct": 93.5,
+    "clearPx": 43,
+    "stC": 4.22
+   },
+   {
+    "id": "f6f26cc3-9653-3be8-b976-a0284034192c",
+    "status": "ice-like",
+    "date": "2026-12-05",
+    "satellite": "Landsat 9",
+    "snowIcePct": 95.6,
+    "clearPct": 50.0,
+    "clearPx": 45,
+    "stC": -12.81
+   },
+   {
+    "id": "d0191782-3f98-3aa4-ac97-ec99d1a7a9b6",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 95.5,
+    "clearPx": 42,
+    "stC": 11.18
+   },
+   {
+    "id": "968772b9-033a-3132-a6d2-6339ba90a394",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 86,
+    "stC": 8.09
+   },
+   {
+    "id": "17bc6988-3a80-3bf8-8782-4a474637c05b",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 50.0,
+    "clearPx": 45,
+    "stC": 9.88
+   },
+   {
+    "id": "278ce8c8-a694-3fd6-99b9-57409ccb47af",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 90,
+    "stC": 5.48
+   },
+   {
+    "id": "9b41686f-b80c-3b25-b3ff-1dd8acbf2034",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 4.3,
+    "clearPct": 100.0,
+    "clearPx": 46,
+    "stC": 14.86
+   },
+   {
+    "id": "2e966f26-948a-3e46-be6d-9e95e82d3166",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 28.4,
+    "clearPct": 84.1,
+    "clearPx": 74,
+    "stC": 11.78
+   },
+   {
+    "id": "27544499-56b6-3927-b56b-b7945e0c286d",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 42,
+    "stC": 13.94
+   },
+   {
+    "id": "057483c4-67c8-3f95-8286-3b3b3826e31d",
+    "status": "open-like",
+    "date": "2026-11-02",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 42,
+    "stC": 3.9
+   },
+   {
+    "id": "b0de8aa5-5e2e-3afd-bc15-d7e46a7f71f4",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 4.8,
+    "clearPct": 50.0,
+    "clearPx": 42,
+    "stC": 14.43
+   },
+   {
+    "id": "3ecd1b06-f2d0-36db-afc2-340deddd6678",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 41,
+    "stC": 12.99
+   },
+   {
+    "id": "89ed7bb1-8b27-3f5c-84b1-29e022dd5807",
+    "status": "ice-like",
+    "date": "2026-12-05",
+    "satellite": "Landsat 9",
+    "snowIcePct": 74.4,
+    "clearPct": 50.0,
+    "clearPx": 43,
+    "stC": 0.82
+   },
+   {
+    "id": "9db06a1a-07e9-3d9a-8a7b-fb88c4178225",
+    "status": "ice-like",
+    "date": "2026-11-04",
+    "satellite": "Landsat 8",
+    "snowIcePct": 100.0,
+    "clearPct": 100.0,
+    "clearPx": 84,
+    "stC": -1.38
+   },
+   {
+    "id": "433098aa-484c-38e2-a87c-65c63aa85cfc",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 40,
+    "stC": 14.12
+   },
+   {
+    "id": "983e33b6-f3ea-3c20-b5f7-17ddf7c85b96",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 2.3,
+    "clearPct": 100.0,
+    "clearPx": 43,
+    "stC": 13.05
+   },
+   {
+    "id": "12ef7fe2-cdf1-369f-b49a-e5a606415140",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 50.0,
+    "clearPx": 43,
+    "stC": 17.98
+   },
+   {
+    "id": "fabd4881-977e-3526-8f3f-e5225f792dbe",
+    "status": "ice-like",
+    "date": "2026-11-04",
+    "satellite": "Landsat 8",
+    "snowIcePct": 97.8,
+    "clearPct": 100.0,
+    "clearPx": 45,
+    "stC": -5.16
+   },
+   {
+    "id": "0abae5e4-bdc8-33a5-b2bb-f06c4d1d2c37",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 43,
+    "stC": 15.2
+   },
+   {
+    "id": "d9f138bc-a47e-36d4-9a89-ac249d72a050",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 82,
+    "stC": 13.62
+   },
+   {
+    "id": "0520e22f-5f08-3bab-b157-67a56ccf5709",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 20.5,
+    "clearPct": 100.0,
+    "clearPx": 39,
+    "stC": 14.63
+   },
+   {
+    "id": "df5523d2-fef9-3054-910e-93c16a036747",
+    "status": "ice-like",
+    "date": "2026-12-05",
+    "satellite": "Landsat 9",
+    "snowIcePct": 53.7,
+    "clearPct": 50.0,
+    "clearPx": 41,
+    "stC": 1.07
+   },
+   {
+    "id": "7c6b02fd-7f53-394b-a77c-3bfda4522cbd",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 50.0,
+    "clearPx": 40,
+    "stC": 13.3
+   },
+   {
+    "id": "5c57e0a5-6f89-3894-8814-182a5ae77cdf",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 90.2,
+    "clearPx": 37,
+    "stC": 12.66
+   },
+   {
+    "id": "67c5291b-f98e-363f-bdea-597522a11126",
+    "status": "ice-like",
+    "date": "2026-11-04",
+    "satellite": "Landsat 8",
+    "snowIcePct": 85.4,
+    "clearPct": 50.0,
+    "clearPx": 41,
+    "stC": -3.21
+   },
+   {
+    "id": "3e857403-d2a6-3744-a50b-fe0bb07ff61e",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 29.5,
+    "clearPct": 100.0,
+    "clearPx": 44,
+    "stC": 13.32
+   },
+   {
+    "id": "a79657fa-7bd7-35da-833f-7a411978527d",
+    "status": "ice-like",
+    "date": "2026-12-05",
+    "satellite": "Landsat 9",
+    "snowIcePct": 66.7,
+    "clearPct": 50.0,
+    "clearPx": 36,
+    "stC": 0.85
+   },
+   {
+    "id": "36419c92-41f3-388b-b322-b6161b4b8d25",
+    "status": "open-like",
+    "date": "2026-11-04",
+    "satellite": "Landsat 8",
+    "snowIcePct": 45.2,
+    "clearPct": 50.0,
+    "clearPx": 42,
+    "stC": 7.08
+   },
+   {
+    "id": "d5740f24-c72b-332b-965f-346a61b2c220",
+    "status": "ice-like",
+    "date": "2026-11-04",
+    "satellite": "Landsat 8",
+    "snowIcePct": 89.5,
+    "clearPct": 100.0,
+    "clearPx": 38,
+    "stC": -2.7
+   },
+   {
+    "id": "af6f6388-37ee-3998-9a54-8a3ea384c766",
+    "status": "ice-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 53.1,
+    "clearPct": 100.0,
+    "clearPx": 32,
+    "stC": 13.61
+   },
+   {
+    "id": "d8e8b5d6-0515-322c-a116-427ac3d9a6f8",
+    "status": "open-like",
+    "date": "2026-11-04",
+    "satellite": "Landsat 8",
+    "snowIcePct": 11.9,
+    "clearPct": 50.0,
+    "clearPx": 42,
+    "stC": 7.82
+   },
+   {
+    "id": "0c18108d-cdef-30fe-9e7c-ee74acda7114",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 2.6,
+    "clearPct": 100.0,
+    "clearPx": 39,
+    "stC": 13.92
+   },
+   {
+    "id": "707890f7-6543-3ca2-bbe4-2737f1f337e7",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 13.9,
+    "clearPct": 100.0,
+    "clearPx": 36,
+    "stC": 14.88
+   },
+   {
+    "id": "b00b5993-f6a6-332d-9c81-597e0d702f2b",
+    "status": "open-like",
+    "date": "2026-11-02",
+    "satellite": "Landsat 8",
+    "snowIcePct": 15.8,
+    "clearPct": 100.0,
+    "clearPx": 38,
+    "stC": 8.41
+   },
+   {
+    "id": "c096c6c5-9257-3904-8db6-152a54c887cd",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 18.4,
+    "clearPct": 50.0,
+    "clearPx": 38,
+    "stC": 14.7
+   },
+   {
+    "id": "b8155e45-3d26-36db-9fcc-c8ba45b58047",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 38,
+    "stC": 10.6
+   },
+   {
+    "id": "c6a78046-20e8-3014-951f-24377501227a",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 2.7,
+    "clearPct": 100.0,
+    "clearPx": 37,
+    "stC": 15.8
+   },
+   {
+    "id": "00fe5cff-5b40-36cd-aece-cc3c80332ccc",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 2.6,
+    "clearPct": 100.0,
+    "clearPx": 38,
+    "stC": 12.4
+   },
+   {
+    "id": "04228a34-af1a-3e4f-b56f-930811bb8b98",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 2.9,
+    "clearPct": 100.0,
+    "clearPx": 35,
+    "stC": 15.11
+   },
+   {
+    "id": "6ea5880d-8f1d-3ceb-bbcb-7a79156f4631",
+    "status": "ice-like",
+    "date": "2026-12-05",
+    "satellite": "Landsat 9",
+    "snowIcePct": 89.2,
+    "clearPct": 100.0,
+    "clearPx": 37,
+    "stC": -10.56
+   },
+   {
+    "id": "255e6e4c-e7ba-3f8b-98c1-459b8abf3a71",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 50.0,
+    "clearPx": 34,
+    "stC": 14.81
+   },
+   {
+    "id": "27d4a2a3-00f0-3234-a177-7895a95c2fb5",
+    "status": "ice-like",
+    "date": "2026-12-05",
+    "satellite": "Landsat 9",
+    "snowIcePct": 72.2,
+    "clearPct": 100.0,
+    "clearPx": 36,
+    "stC": -4.52
+   },
+   {
+    "id": "3dff99a7-88db-34db-b493-6eeb5f260264",
+    "status": "open-like",
+    "date": "2026-12-05",
+    "satellite": "Landsat 9",
+    "snowIcePct": 0.0,
+    "clearPct": 83.9,
+    "clearPx": 26,
+    "stC": -0.74
+   },
+   {
+    "id": "03a663be-dced-3cd4-b594-7383b6aa0bcd",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 9.7,
+    "clearPct": 100.0,
+    "clearPx": 31,
+    "stC": 12.99
+   },
+   {
+    "id": "5cd3bac1-6194-3cba-acd2-09ba2dacdf94",
+    "status": "ice-like",
+    "date": "2026-12-05",
+    "satellite": "Landsat 9",
+    "snowIcePct": 85.7,
+    "clearPct": 50.0,
+    "clearPx": 35,
+    "stC": -2.36
+   },
+   {
+    "id": "961552c4-1c38-3c04-a5ac-669e8174c4a0",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 50.0,
+    "clearPx": 35,
+    "stC": 11.15
+   },
+   {
+    "id": "1ccac7b4-8554-339c-8dfc-3a2ab112ddb5",
+    "status": "open-like",
+    "date": "2026-11-02",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 33,
+    "stC": 7.25
+   },
+   {
+    "id": "d2ce590a-4e76-3d51-8e41-ac23a546be81",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 50.0,
+    "clearPx": 34,
+    "stC": 18.12
+   },
+   {
+    "id": "fb7f9af3-80c7-35a0-9fba-590a9d5fd83e",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 31,
+    "stC": 15.25
+   },
+   {
+    "id": "78c530a0-3edc-3b10-8d3c-1ac7014fe6fc",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 12.5,
+    "clearPct": 100.0,
+    "clearPx": 32,
+    "stC": 14.65
+   },
+   {
+    "id": "f599a6cc-07a1-36c0-9a78-ac0916e9cae8",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 36,
+    "stC": 17.41
+   },
+   {
+    "id": "0ec7afc0-4816-3a07-8c60-0d6a82abc416",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 33,
+    "stC": 14.94
+   },
+   {
+    "id": "8c53ffcd-3cec-381f-93ca-b15a3509f40e",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 41.2,
+    "clearPct": 100.0,
+    "clearPx": 34,
+    "stC": 13.15
+   },
+   {
+    "id": "d2d7a915-4eb7-3a52-9671-0b0c7974628e",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 24.2,
+    "clearPct": 100.0,
+    "clearPx": 33,
+    "stC": 12.89
+   },
+   {
+    "id": "36ae8902-b4ae-3cca-8935-028024b3a67c",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 3.1,
+    "clearPct": 100.0,
+    "clearPx": 32,
+    "stC": 18.55
+   },
+   {
+    "id": "6964151e-1f3b-3e0c-b337-fd5c7f49e4f8",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 50.0,
+    "clearPx": 32,
+    "stC": 13.47
+   },
+   {
+    "id": "3418e15e-7246-3c99-91d8-31db7d1736e5",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 50.0,
+    "clearPx": 34,
+    "stC": 12.96
+   },
+   {
+    "id": "15b0dffb-a377-322b-b773-70719a77b8b1",
+    "status": "ice-like",
+    "date": "2026-12-05",
+    "satellite": "Landsat 9",
+    "snowIcePct": 100.0,
+    "clearPct": 100.0,
+    "clearPx": 32,
+    "stC": -11.21
+   },
+   {
+    "id": "e34e74ce-4f99-3593-a060-29918cc2b782",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 30,
+    "stC": 11.54
+   },
+   {
+    "id": "0104d1bf-221f-3788-9bae-4c447ecb8707",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 76.5,
+    "clearPx": 26,
+    "stC": 9.51
+   },
+   {
+    "id": "7028c0f7-3f53-34b8-b392-440cc77ecf45",
+    "status": "open-like",
+    "date": "2026-12-05",
+    "satellite": "Landsat 9",
+    "snowIcePct": 12.9,
+    "clearPct": 50.0,
+    "clearPx": 31,
+    "stC": 0.8
+   },
+   {
+    "id": "f25c1ddb-01c5-3b48-aff5-89ed96a5b837",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 3.7,
+    "clearPct": 100.0,
+    "clearPx": 27,
+    "stC": 14.79
+   },
+   {
+    "id": "36b7f572-cf47-3df9-9a25-28199a55d24f",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 96.8,
+    "clearPx": 30,
+    "stC": 10.59
+   },
+   {
+    "id": "3963eee2-d17e-3885-9c4c-4ebc407281ae",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 30,
+    "stC": 13.59
+   },
+   {
+    "id": "3aba0786-b611-3ae3-a730-4ca7bb7f64cc",
+    "status": "ice-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 71.9,
+    "clearPct": 53.3,
+    "clearPx": 32,
+    "stC": 3.18
+   },
+   {
+    "id": "bf2245f8-adc5-3577-8dcc-d4da635a10a9",
+    "status": "open-like",
+    "date": "2026-11-02",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 32,
+    "stC": 6.04
+   },
+   {
+    "id": "47393762-7f0c-38fc-ac20-cf17c6175873",
+    "status": "open-like",
+    "date": "2026-11-02",
+    "satellite": "Landsat 8",
+    "snowIcePct": 13.3,
+    "clearPct": 100.0,
+    "clearPx": 30,
+    "stC": 9.78
+   },
+   {
+    "id": "61172981-44f0-3b0c-9678-0568aaab7266",
+    "status": "ice-like",
+    "date": "2026-11-04",
+    "satellite": "Landsat 8",
+    "snowIcePct": 71.4,
+    "clearPct": 100.0,
+    "clearPx": 28,
+    "stC": 1.77
+   },
+   {
+    "id": "a6e9d57c-0e27-3282-92a3-e2f201f98053",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 6.7,
+    "clearPct": 100.0,
+    "clearPx": 60,
+    "stC": 11.72
+   },
+   {
+    "id": "339fb1fc-de1d-3564-85a8-f8e1184a770e",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 96.8,
+    "clearPx": 30,
+    "stC": 10.59
+   },
+   {
+    "id": "676de87e-efcc-3956-b09f-e95478ce9cf0",
+    "status": "open-like",
+    "date": "2026-12-05",
+    "satellite": "Landsat 9",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 29,
+    "stC": 2.89
+   },
+   {
+    "id": "a14fd105-d221-3f99-b013-b95a9defffc6",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 14.3,
+    "clearPct": 100.0,
+    "clearPx": 28,
+    "stC": 14.0
+   },
+   {
+    "id": "42fff0a2-0c19-3e79-b83c-1e2d69c4f658",
+    "status": "open-like",
+    "date": "2026-11-04",
+    "satellite": "Landsat 8",
+    "snowIcePct": 13.8,
+    "clearPct": 100.0,
+    "clearPx": 29,
+    "stC": 7.26
+   },
+   {
+    "id": "46a8092d-fe3d-3cdf-87b2-3d6012366bd2",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 21.4,
+    "clearPct": 50.0,
+    "clearPx": 28,
+    "stC": 7.35
+   },
+   {
+    "id": "4744d8b8-a55f-3c20-b03c-fd0ee6e5ca97",
+    "status": "ice-like",
+    "date": "2026-11-04",
+    "satellite": "Landsat 8",
+    "snowIcePct": 100.0,
+    "clearPct": 50.0,
+    "clearPx": 28,
+    "stC": -1.5
+   },
+   {
+    "id": "1da1cdcf-6358-390b-ae5b-a81d3ca34cd9",
+    "status": "ice-like",
+    "date": "2026-11-04",
+    "satellite": "Landsat 8",
+    "snowIcePct": 56.4,
+    "clearPct": 98.2,
+    "clearPx": 55,
+    "stC": -6.83
+   },
+   {
+    "id": "f79f291a-a45c-3883-a3b3-a4c0e0515be2",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 50.0,
+    "clearPx": 34,
+    "stC": 13.14
+   },
+   {
+    "id": "bbe7bb83-c84b-3da2-bf27-e652af964fba",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 46.2,
+    "clearPct": 50.0,
+    "clearPx": 26,
+    "stC": 13.32
+   },
+   {
+    "id": "3b389d87-13f8-3acb-8f87-916bc7db4028",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 31.0,
+    "clearPct": 100.0,
+    "clearPx": 29,
+    "stC": 13.93
+   },
+   {
+    "id": "fb8d085d-42ce-39e6-bba0-8c253a9f592f",
+    "status": "open-like",
+    "date": "2026-12-05",
+    "satellite": "Landsat 9",
+    "snowIcePct": 33.3,
+    "clearPct": 50.0,
+    "clearPx": 30,
+    "stC": 1.26
+   },
+   {
+    "id": "3670151b-2193-3f58-aeb4-ec9d5d4cefab",
+    "status": "ice-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 68.0,
+    "clearPct": 100.0,
+    "clearPx": 25,
+    "stC": 13.13
+   },
+   {
+    "id": "f27569b3-aab2-3b4c-bee4-b77af53a8810",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 52,
+    "stC": 6.61
+   },
+   {
+    "id": "18560b96-94af-31fa-8943-215948ece5fa",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 50.0,
+    "clearPx": 30,
+    "stC": 13.97
+   },
+   {
+    "id": "4d55ee4e-9d5a-346d-b14c-60991ad85a8c",
+    "status": "open-like",
+    "date": "2026-12-05",
+    "satellite": "Landsat 9",
+    "snowIcePct": 0.0,
+    "clearPct": 50.0,
+    "clearPx": 23,
+    "stC": 3.13
+   },
+   {
+    "id": "4f04bdaf-54d4-37b9-ae2c-3953eb04d9af",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 27,
+    "stC": 11.43
+   },
+   {
+    "id": "e8278dc4-67de-3d52-89d3-c110612b3d18",
+    "status": "open-like",
+    "date": "2026-11-02",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 28,
+    "stC": 9.58
+   },
+   {
+    "id": "470eeeef-1da3-3e5f-ab11-325580ff14ec",
+    "status": "open-like",
+    "date": "2026-11-02",
+    "satellite": "Landsat 8",
+    "snowIcePct": 19.2,
+    "clearPct": 100.0,
+    "clearPx": 26,
+    "stC": 8.08
+   },
+   {
+    "id": "11a6e8fa-6cb2-310c-a7de-6f087220dea8",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 7.1,
+    "clearPct": 100.0,
+    "clearPx": 28,
+    "stC": 14.15
+   },
+   {
+    "id": "a3069043-0660-3876-bb38-4fcff3350c2f",
+    "status": "ice-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 100.0,
+    "clearPct": 58.6,
+    "clearPx": 17,
+    "stC": 1.06
+   },
+   {
+    "id": "69cdd410-70c1-3864-bd61-9a1fead59c1d",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 3.6,
+    "clearPct": 100.0,
+    "clearPx": 28,
+    "stC": 14.71
+   },
+   {
+    "id": "a74927a7-cbde-37a8-b774-1a545bca16d8",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 50.0,
+    "clearPx": 25,
+    "stC": 13.09
+   },
+   {
+    "id": "9d40475c-4068-3040-bc1f-83211b418ce4",
+    "status": "open-like",
+    "date": "2026-11-04",
+    "satellite": "Landsat 8",
+    "snowIcePct": 48.0,
+    "clearPct": 100.0,
+    "clearPx": 25,
+    "stC": 7.96
+   },
+   {
+    "id": "271ef031-2c62-3699-b23f-d159b148fec6",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 3.6,
+    "clearPct": 100.0,
+    "clearPx": 28,
+    "stC": 12.98
+   },
+   {
+    "id": "164a0234-85b7-32ab-8c6b-bcdd3c904190",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 25,
+    "stC": 10.2
+   },
+   {
+    "id": "ad2a8075-3a3b-38cd-b059-80ffb38c7271",
+    "status": "ice-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 100.0,
+    "clearPct": 51.9,
+    "clearPx": 28,
+    "stC": 0.65
+   },
+   {
+    "id": "305f7a53-4de8-342f-a2f5-2442b7932ac1",
+    "status": "ice-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 51.7,
+    "clearPct": 100.0,
+    "clearPx": 29,
+    "stC": 13.1
+   },
+   {
+    "id": "8c95250b-bbc9-38c6-bfef-790e368737dc",
+    "status": "open-like",
+    "date": "2026-11-02",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 57.1,
+    "clearPx": 16,
+    "stC": 6.17
+   },
+   {
+    "id": "5cdabcd6-f6bd-324c-857b-315fd1c0db91",
+    "status": "ice-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 56.0,
+    "clearPct": 100.0,
+    "clearPx": 25,
+    "stC": 11.62
+   },
+   {
+    "id": "c451716a-d965-307d-92eb-78a30fc6570d",
+    "status": "ice-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 100.0,
+    "clearPct": 53.6,
+    "clearPx": 30,
+    "stC": 0.73
+   },
+   {
+    "id": "dc22935a-4e7a-3b94-b785-be288a8c0885",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 29,
+    "stC": 16.44
+   },
+   {
+    "id": "c7fb3223-7258-3fb4-927f-bfa1c8413ac1",
+    "status": "ice-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 76.0,
+    "clearPct": 92.6,
+    "clearPx": 25,
+    "stC": 3.83
+   },
+   {
+    "id": "c2c88f6f-c8fc-33e7-adf2-ada06b056fd4",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 54,
+    "stC": 11.31
+   },
+   {
+    "id": "00f91864-e555-38bf-badc-83564c306683",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 28.0,
+    "clearPct": 100.0,
+    "clearPx": 25,
+    "stC": 13.69
+   },
+   {
+    "id": "138edad0-527a-3af2-9e76-c57025472d7c",
+    "status": "ice-like",
+    "date": "2026-12-05",
+    "satellite": "Landsat 9",
+    "snowIcePct": 72.0,
+    "clearPct": 50.0,
+    "clearPx": 25,
+    "stC": 0.96
+   },
+   {
+    "id": "ed05c51b-40f3-3c8b-a034-182058d47feb",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 58.7,
+    "clearPx": 27,
+    "stC": 11.24
+   },
+   {
+    "id": "7e5677d2-a5b4-3fde-be77-69c26a96a702",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 52,
+    "stC": 7.38
+   },
+   {
+    "id": "cfa42ec8-3244-3aa5-ba9d-ef23e05b69f3",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 25,
+    "stC": 13.57
+   },
+   {
+    "id": "bd379e58-63cc-3af7-8658-ae42c8b3ecf5",
+    "status": "open-like",
+    "date": "2026-11-02",
+    "satellite": "Landsat 8",
+    "snowIcePct": 11.5,
+    "clearPct": 100.0,
+    "clearPx": 26,
+    "stC": 5.9
+   },
+   {
+    "id": "d9e5d1ac-e61d-3786-8074-93fe55fa1e37",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 28.6,
+    "clearPct": 100.0,
+    "clearPx": 21,
+    "stC": 13.73
+   },
+   {
+    "id": "7a9b5ee2-f442-32e2-bcfd-91a228f402ce",
+    "status": "ice-like",
+    "date": "2026-12-05",
+    "satellite": "Landsat 9",
+    "snowIcePct": 65.2,
+    "clearPct": 50.0,
+    "clearPx": 23,
+    "stC": 1.11
+   },
+   {
+    "id": "2e42955b-aa07-3e9b-9eb3-c20250a810ef",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 58,
+    "stC": 16.38
+   },
+   {
+    "id": "7dbebc06-c98c-3228-8a5b-27eaac6ed5e6",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 29.2,
+    "clearPct": 100.0,
+    "clearPx": 24,
+    "stC": 13.1
+   },
+   {
+    "id": "42a8f926-f448-3bd1-af7d-62c5db2b17b1",
+    "status": "open-like",
+    "date": "2026-11-02",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 25,
+    "stC": 8.29
+   },
+   {
+    "id": "9d1d6a2f-5c8a-3cf1-90d7-ec318a3c90fc",
+    "status": "ice-like",
+    "date": "2026-12-05",
+    "satellite": "Landsat 9",
+    "snowIcePct": 64.0,
+    "clearPct": 100.0,
+    "clearPx": 25,
+    "stC": -0.58
+   },
+   {
+    "id": "714a949c-3f00-3a3f-ac15-96b07cb052cf",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 8.0,
+    "clearPct": 100.0,
+    "clearPx": 25,
+    "stC": 7.83
+   },
+   {
+    "id": "606871a0-b670-32e1-aab7-f9b6f4c8b6de",
+    "status": "ice-like",
+    "date": "2026-12-05",
+    "satellite": "Landsat 9",
+    "snowIcePct": 61.5,
+    "clearPct": 50.0,
+    "clearPx": 26,
+    "stC": 1.13
+   },
+   {
+    "id": "4e8b9b66-6267-3666-87f5-15be9a6fb031",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 50.0,
+    "clearPx": 24,
+    "stC": 14.18
+   },
+   {
+    "id": "fb89f375-2425-3020-81bf-65ecbdfb6b2d",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 25,
+    "stC": 13.79
+   },
+   {
+    "id": "a71e9da6-887f-3b49-9135-ae5bb197e1bd",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 95.7,
+    "clearPx": 22,
+    "stC": 12.9
+   },
+   {
+    "id": "a2177ecb-ec25-3524-b2b4-b2e35a60f10a",
+    "status": "ice-like",
+    "date": "2026-12-05",
+    "satellite": "Landsat 9",
+    "snowIcePct": 88.5,
+    "clearPct": 100.0,
+    "clearPx": 26,
+    "stC": -2.54
+   },
+   {
+    "id": "2dc90e66-3303-34fe-8d48-c99dde150f24",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 77.3,
+    "clearPx": 17,
+    "stC": 10.8
+   },
+   {
+    "id": "3dd20340-b6e2-3f83-b975-b02c9d50b61f",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 25.0,
+    "clearPct": 50.0,
+    "clearPx": 24,
+    "stC": 15.79
+   },
+   {
+    "id": "ad1203e8-7cd8-3081-adb2-6dc5ff615962",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 25,
+    "stC": 13.26
+   },
+   {
+    "id": "5b515486-d0d8-3444-841d-f5a1b94e7156",
+    "status": "ice-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 52.0,
+    "clearPct": 100.0,
+    "clearPx": 25,
+    "stC": 11.68
+   },
+   {
+    "id": "27a355a3-b0c0-39ac-84fe-a48064c8bfc8",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 24,
+    "stC": 11.29
+   },
+   {
+    "id": "d95af457-56b8-3946-a6d5-3ba6567e25c3",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 23,
+    "stC": 15.61
+   },
+   {
+    "id": "e0ec5130-4738-31f7-9183-0cfde09e1b15",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 4.0,
+    "clearPct": 100.0,
+    "clearPx": 50,
+    "stC": 14.23
+   },
+   {
+    "id": "23e79ef0-bc1c-3946-bbff-67010de99cbd",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 24,
+    "stC": 12.69
+   },
+   {
+    "id": "1f746d01-8fa0-353c-9bc8-bce286afc4b0",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 22.7,
+    "clearPct": 100.0,
+    "clearPx": 22,
+    "stC": 14.04
+   },
+   {
+    "id": "349c0f0c-44dc-3b35-972d-d3454d0d4691",
+    "status": "open-like",
+    "date": "2026-12-05",
+    "satellite": "Landsat 9",
+    "snowIcePct": 33.3,
+    "clearPct": 50.0,
+    "clearPx": 24,
+    "stC": 1.8
+   },
+   {
+    "id": "e90df1d6-8a2a-39a0-8a92-f27cbe4121fe",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 21,
+    "stC": 6.9
+   },
+   {
+    "id": "24562031-d92a-31da-8305-0ebb245876c0",
+    "status": "ice-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 100.0,
+    "clearPct": 58.7,
+    "clearPx": 27,
+    "stC": -0.23
+   },
+   {
+    "id": "f2cb515c-485a-3154-a0fa-6e09821d2c14",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 50.0,
+    "clearPx": 24,
+    "stC": 13.54
+   },
+   {
+    "id": "b200059e-e2bb-3811-a6a9-29414b38fab3",
+    "status": "open-like",
+    "date": "2026-11-04",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 23,
+    "stC": 10.16
+   },
+   {
+    "id": "bed3b24f-9055-3e62-91dc-76974bcd70a4",
+    "status": "ice-like",
+    "date": "2026-11-04",
+    "satellite": "Landsat 8",
+    "snowIcePct": 100.0,
+    "clearPct": 100.0,
+    "clearPx": 22,
+    "stC": -2.2
+   },
+   {
+    "id": "b2b38a38-147e-3ddf-b9ed-6c7ab0364791",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 27.3,
+    "clearPct": 100.0,
+    "clearPx": 22,
+    "stC": 14.97
+   },
+   {
+    "id": "c76438bb-a997-3b6c-bf6a-bbc396585cd8",
+    "status": "ice-like",
+    "date": "2026-11-04",
+    "satellite": "Landsat 8",
+    "snowIcePct": 100.0,
+    "clearPct": 83.3,
+    "clearPx": 40,
+    "stC": -1.28
+   },
+   {
+    "id": "cb62d080-06d2-38ad-97c5-39666701193f",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 20,
+    "stC": 12.03
+   },
+   {
+    "id": "2e7fc184-f78a-3306-be64-3aad417d6916",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 42,
+    "stC": 11.22
+   },
+   {
+    "id": "40047639-e7fd-3a5a-87c4-5d601648441f",
+    "status": "ice-like",
+    "date": "2026-12-05",
+    "satellite": "Landsat 9",
+    "snowIcePct": 59.1,
+    "clearPct": 50.0,
+    "clearPx": 22,
+    "stC": 1.33
+   },
+   {
+    "id": "c0b87d04-f3bb-3dc6-9989-8ec0c4f4632a",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 17.4,
+    "clearPct": 100.0,
+    "clearPx": 23,
+    "stC": 13.81
+   },
+   {
+    "id": "4b46e1a1-610f-3255-84ff-2936bc963fdf",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 30.4,
+    "clearPct": 100.0,
+    "clearPx": 23,
+    "stC": 14.19
+   },
+   {
+    "id": "d79ec99f-a27e-3ea0-b9c4-f84280b4451e",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 9.1,
+    "clearPct": 50.0,
+    "clearPx": 22,
+    "stC": 15.25
+   },
+   {
+    "id": "a215df7e-52fb-3a62-83d7-d7fdbfdcfc23",
+    "status": "open-like",
+    "date": "2026-11-04",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 23,
+    "stC": 12.74
+   },
+   {
+    "id": "f2a1a332-573d-391b-a43a-f0ae3d050a9b",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 42,
+    "stC": 12.16
+   },
+   {
+    "id": "f08f7587-1dea-3162-a607-2b63b6c28d20",
+    "status": "ice-like",
+    "date": "2026-12-05",
+    "satellite": "Landsat 9",
+    "snowIcePct": 100.0,
+    "clearPct": 100.0,
+    "clearPx": 22,
+    "stC": -12.31
+   },
+   {
+    "id": "2506fb42-201d-33da-8ac3-90544c11f739",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 44,
+    "stC": 13.22
+   },
+   {
+    "id": "fa148778-af80-3291-8b95-5bdc078fd15e",
+    "status": "open-like",
+    "date": "2026-11-02",
+    "satellite": "Landsat 8",
+    "snowIcePct": 34.8,
+    "clearPct": 100.0,
+    "clearPx": 23,
+    "stC": 6.96
+   },
+   {
+    "id": "c58f72b7-f3e7-3e16-b532-85e46d500f4c",
+    "status": "ice-like",
+    "date": "2026-12-05",
+    "satellite": "Landsat 9",
+    "snowIcePct": 100.0,
+    "clearPct": 100.0,
+    "clearPx": 21,
+    "stC": -2.83
+   },
+   {
+    "id": "77e98621-d388-3e6f-837f-da56ab7e4f2e",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 50.0,
+    "clearPx": 22,
+    "stC": 2.59
+   },
+   {
+    "id": "f31b35db-a5e5-36f4-ad83-657e90abfdfc",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 20,
+    "stC": 13.93
+   },
+   {
+    "id": "a7335987-7018-3db2-bfd0-bb8e4b6c73cd",
+    "status": "ice-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 88.9,
+    "clearPct": 100.0,
+    "clearPx": 18,
+    "stC": 12.17
+   },
+   {
+    "id": "a0f4a82d-8c94-342d-90a3-2f27221d7924",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 50.0,
+    "clearPx": 23,
+    "stC": 14.81
+   },
+   {
+    "id": "a8dcaae5-6f27-3e7b-8752-c9022839bc43",
+    "status": "ice-like",
+    "date": "2026-12-05",
+    "satellite": "Landsat 9",
+    "snowIcePct": 63.6,
+    "clearPct": 50.0,
+    "clearPx": 22,
+    "stC": 0.98
+   },
+   {
+    "id": "b1029a72-c78c-3e32-a858-1c8e2eaf7e20",
+    "status": "open-like",
+    "date": "2026-11-02",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 21,
+    "stC": 4.28
+   },
+   {
+    "id": "2623f5e4-1d64-360f-9a05-04b91b12a9f0",
+    "status": "ice-like",
+    "date": "2026-12-05",
+    "satellite": "Landsat 9",
+    "snowIcePct": 71.4,
+    "clearPct": 50.0,
+    "clearPx": 21,
+    "stC": 1.36
+   },
+   {
+    "id": "3b8d7af6-dbd0-3592-8b0d-b92f0e995a95",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 20,
+    "stC": 15.02
+   },
+   {
+    "id": "9e6e113e-daf4-3690-9534-4a468fc987fb",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 20,
+    "stC": 12.11
+   },
+   {
+    "id": "340139de-66c5-3f08-bf91-30b05a3c89f8",
+    "status": "open-like",
+    "date": "2026-11-02",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 22,
+    "stC": 5.16
+   },
+   {
+    "id": "b3e6213e-3d2a-391e-8fdc-3a9b1d4b1bb8",
+    "status": "ice-like",
+    "date": "2026-11-04",
+    "satellite": "Landsat 8",
+    "snowIcePct": 93.3,
+    "clearPct": 78.9,
+    "clearPx": 30,
+    "stC": 0.11
+   },
+   {
+    "id": "c110c184-b4b4-330b-b280-7a8b2f0b8cf9",
+    "status": "ice-like",
+    "date": "2026-12-05",
+    "satellite": "Landsat 9",
+    "snowIcePct": 65.0,
+    "clearPct": 50.0,
+    "clearPx": 20,
+    "stC": 0.82
+   },
+   {
+    "id": "85f089de-d14e-3359-8540-9cfa27c25097",
+    "status": "open-like",
+    "date": "2026-12-05",
+    "satellite": "Landsat 9",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 19,
+    "stC": 1.4
+   },
+   {
+    "id": "6f1e23d6-6adf-3c79-9215-ad515a8dac9a",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 20.0,
+    "clearPct": 50.0,
+    "clearPx": 20,
+    "stC": 14.39
+   },
+   {
+    "id": "c8cdc48c-0bd7-33b8-8a46-7f1c92685ed8",
+    "status": "ice-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 55.0,
+    "clearPct": 100.0,
+    "clearPx": 40,
+    "stC": 5.66
+   },
+   {
+    "id": "3525b08d-da55-3925-9513-6336f253b7ee",
+    "status": "open-like",
+    "date": "2026-11-02",
+    "satellite": "Landsat 8",
+    "snowIcePct": 10.5,
+    "clearPct": 100.0,
+    "clearPx": 19,
+    "stC": 6.27
+   },
+   {
+    "id": "fa64bdaa-e490-3a86-ab4f-b8335bf8aea7",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 38,
+    "stC": 12.44
+   },
+   {
+    "id": "87a04667-a0bc-3dda-afc2-012f2ff6b56d",
+    "status": "ice-like",
+    "date": "2026-11-04",
+    "satellite": "Landsat 8",
+    "snowIcePct": 100.0,
+    "clearPct": 100.0,
+    "clearPx": 40,
+    "stC": -0.81
+   },
+   {
+    "id": "73d6061f-32ed-38ee-924a-205c572aa1e2",
+    "status": "ice-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 83.3,
+    "clearPct": 100.0,
+    "clearPx": 18,
+    "stC": 11.08
+   },
+   {
+    "id": "90533559-d0b2-39b9-b0b5-98b1d55b7a77",
+    "status": "ice-like",
+    "date": "2026-12-05",
+    "satellite": "Landsat 9",
+    "snowIcePct": 63.2,
+    "clearPct": 50.0,
+    "clearPx": 19,
+    "stC": 1.82
+   },
+   {
+    "id": "db952ce2-5cda-3630-b996-005b8ca25274",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 15.6,
+    "clearPct": 100.0,
+    "clearPx": 32,
+    "stC": 13.04
+   },
+   {
+    "id": "1782c48f-aab0-3e2a-8e7c-d23a53b6e322",
+    "status": "open-like",
+    "date": "2026-11-02",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 18,
+    "stC": 9.42
+   },
+   {
+    "id": "cd7c639e-742b-323f-918c-bef6f2286590",
+    "status": "ice-like",
+    "date": "2026-11-02",
+    "satellite": "Landsat 8",
+    "snowIcePct": 95.0,
+    "clearPct": 100.0,
+    "clearPx": 20,
+    "stC": -1.43
+   },
+   {
+    "id": "79815c56-ce97-3180-8253-fadc5211d530",
+    "status": "open-like",
+    "date": "2026-11-02",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 18,
+    "stC": 7.1
+   },
+   {
+    "id": "843987a8-f383-3fbe-8935-a283ff99e9d8",
+    "status": "open-like",
+    "date": "2026-12-05",
+    "satellite": "Landsat 9",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 17,
+    "stC": 3.04
+   },
+   {
+    "id": "525f1af7-cd80-3a9d-a273-8707f346dfdd",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 17,
+    "stC": 14.94
+   },
+   {
+    "id": "de5d16b9-359a-3d9a-a869-dab26242d96c",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 23.5,
+    "clearPct": 100.0,
+    "clearPx": 17,
+    "stC": 14.32
+   },
+   {
+    "id": "0385e9dd-f04e-3d07-bb74-ab24bc39b19d",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 50.0,
+    "clearPx": 20,
+    "stC": 10.79
+   },
+   {
+    "id": "9735717d-3020-306d-9dd3-150d8d7c299d",
+    "status": "open-like",
+    "date": "2026-12-05",
+    "satellite": "Landsat 9",
+    "snowIcePct": 33.3,
+    "clearPct": 50.0,
+    "clearPx": 18,
+    "stC": 1.63
+   },
+   {
+    "id": "4f2caa23-4ae5-37a2-b9f9-3d9b9e5b3179",
+    "status": "open-like",
+    "date": "2026-11-04",
+    "satellite": "Landsat 8",
+    "snowIcePct": 26.3,
+    "clearPct": 100.0,
+    "clearPx": 19,
+    "stC": 10.6
+   },
+   {
+    "id": "cee33e24-756f-388f-9fe2-d9d4d9aa7f20",
+    "status": "open-like",
+    "date": "2026-12-05",
+    "satellite": "Landsat 9",
+    "snowIcePct": 15.0,
+    "clearPct": 50.0,
+    "clearPx": 20,
+    "stC": 1.4
+   },
+   {
+    "id": "2eeb9402-2599-3485-a0e2-9ecb1b6d527d",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 32,
+    "stC": 12.43
+   },
+   {
+    "id": "21a9fce3-5375-34bf-b9d8-926444c74f1c",
+    "status": "open-like",
+    "date": "2026-11-02",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 55.0,
+    "clearPx": 11,
+    "stC": 4.1
+   },
+   {
+    "id": "7ce12049-f867-3acc-acf3-cd2398f6126d",
+    "status": "open-like",
+    "date": "2026-11-02",
+    "satellite": "Landsat 8",
+    "snowIcePct": 11.8,
+    "clearPct": 100.0,
+    "clearPx": 17,
+    "stC": 9.15
+   },
+   {
+    "id": "6854462a-41ce-3543-af3c-cc1c476c8030",
+    "status": "open-like",
+    "date": "2026-11-02",
+    "satellite": "Landsat 8",
+    "snowIcePct": 5.9,
+    "clearPct": 100.0,
+    "clearPx": 17,
+    "stC": 9.53
+   },
+   {
+    "id": "480b8b43-3f77-3e10-b6b3-e8cf5e84a5e4",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 17,
+    "stC": 12.06
+   },
+   {
+    "id": "64c94ccd-4be3-3e50-9e4f-cb90a560b556",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 18,
+    "stC": 16.3
+   },
+   {
+    "id": "85bf74b3-23fc-3274-a2cd-21473d6f7906",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 50.0,
+    "clearPx": 18,
+    "stC": 16.53
+   },
+   {
+    "id": "c79069d1-6dfe-3d55-a682-717f927e3c79",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 18,
+    "stC": 15.37
+   },
+   {
+    "id": "17d62f75-7234-3e96-87dc-d14970dab00e",
+    "status": "ice-like",
+    "date": "2026-11-04",
+    "satellite": "Landsat 8",
+    "snowIcePct": 100.0,
+    "clearPct": 50.0,
+    "clearPx": 17,
+    "stC": -1.37
+   },
+   {
+    "id": "483ed4fc-b014-3e00-a7cf-73e6288de34e",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 50.0,
+    "clearPx": 18,
+    "stC": 8.4
+   },
+   {
+    "id": "473dc95f-7db7-3e03-8649-82e112e9717a",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 18,
+    "stC": 12.91
+   },
+   {
+    "id": "d1888815-5478-3c32-a287-0fdc3c9f074d",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 31.2,
+    "clearPct": 100.0,
+    "clearPx": 16,
+    "stC": 13.35
+   },
+   {
+    "id": "8b1d425a-06dd-37bb-b374-de1c480f9462",
+    "status": "open-like",
+    "date": "2026-11-02",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 17,
+    "stC": 8.6
+   },
+   {
+    "id": "9b4029c5-5738-3019-9f38-cfbcb2647d43",
+    "status": "open-like",
+    "date": "2026-11-04",
+    "satellite": "Landsat 8",
+    "snowIcePct": 22.2,
+    "clearPct": 50.0,
+    "clearPx": 18,
+    "stC": 9.93
+   },
+   {
+    "id": "1c5813de-9cb3-3f68-b3c8-f92b12d8e684",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 21,
+    "stC": 13.03
+   },
+   {
+    "id": "9fba52ba-5a37-3966-a7dc-f3ad151bfc1a",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 5.9,
+    "clearPct": 100.0,
+    "clearPx": 17,
+    "stC": 13.7
+   },
+   {
+    "id": "42bb6f55-2951-3658-8042-248c39557e92",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 16,
+    "stC": 18.06
+   },
+   {
+    "id": "9c7ed8e4-61da-3db7-9d3a-05519d452abf",
+    "status": "open-like",
+    "date": "2026-11-02",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 17,
+    "stC": 6.25
+   },
+   {
+    "id": "1d4e692e-7c3b-361d-8079-21c12c99a0be",
+    "status": "open-like",
+    "date": "2026-11-02",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 18,
+    "stC": 6.46
+   },
+   {
+    "id": "420aa64a-d9be-35c9-89a8-5444ccf50792",
+    "status": "open-like",
+    "date": "2026-11-02",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 17,
+    "stC": 9.75
+   },
+   {
+    "id": "70e848a5-68b0-3143-9cfe-b14ffa3e6606",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 78.1,
+    "clearPx": 25,
+    "stC": 8.67
+   },
+   {
+    "id": "16214eee-26f1-3b24-b140-05eb47e2c8bb",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 23.3,
+    "clearPct": 100.0,
+    "clearPx": 30,
+    "stC": 12.77
+   },
+   {
+    "id": "1231699c-5404-347e-94c0-443cfb7701cb",
+    "status": "open-like",
+    "date": "2026-11-04",
+    "satellite": "Landsat 8",
+    "snowIcePct": 22.2,
+    "clearPct": 100.0,
+    "clearPx": 18,
+    "stC": 9.58
+   },
+   {
+    "id": "a7b7e894-3ce2-3024-8c25-af0be680382f",
+    "status": "ice-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 75.0,
+    "clearPct": 100.0,
+    "clearPx": 32,
+    "stC": -1.41
+   },
+   {
+    "id": "a3bb5ba7-7378-37e3-b8f6-8354ac07bfaf",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 13,
+    "stC": 14.25
+   },
+   {
+    "id": "d6950510-e7f3-3086-b5c5-f1b64556244b",
+    "status": "open-like",
+    "date": "2026-11-02",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 82.4,
+    "clearPx": 14,
+    "stC": 7.07
+   },
+   {
+    "id": "c932f19d-ba37-3c2a-b52f-51cc95b2ca8c",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 14,
+    "stC": 12.81
+   },
+   {
+    "id": "f07ae378-49c4-31b2-a0f0-c17b05a56331",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 18,
+    "stC": 11.16
+   },
+   {
+    "id": "22e90181-2cf3-304e-b7c8-e5d4f227d3b4",
+    "status": "ice-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 75.0,
+    "clearPct": 50.0,
+    "clearPx": 16,
+    "stC": 3.19
+   },
+   {
+    "id": "8d4a126a-38d3-3243-87e9-c88e6b84ac17",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 16,
+    "stC": 15.42
+   },
+   {
+    "id": "db771170-49a0-3dd3-9a26-8c7dbe58d25e",
+    "status": "ice-like",
+    "date": "2026-12-05",
+    "satellite": "Landsat 9",
+    "snowIcePct": 100.0,
+    "clearPct": 50.0,
+    "clearPx": 16,
+    "stC": -2.0
+   },
+   {
+    "id": "10d65937-3b2b-365b-8687-f1887f3b7421",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 17,
+    "stC": 14.63
+   },
+   {
+    "id": "cd222343-a9d7-36e8-8e89-775ef93de56f",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 7.1,
+    "clearPct": 87.5,
+    "clearPx": 14,
+    "stC": 8.18
+   },
+   {
+    "id": "002280fc-c6f5-3173-88ba-cdc39001647a",
+    "status": "ice-like",
+    "date": "2026-12-05",
+    "satellite": "Landsat 9",
+    "snowIcePct": 94.4,
+    "clearPct": 100.0,
+    "clearPx": 18,
+    "stC": -4.12
+   },
+   {
+    "id": "7cedba86-7985-31e6-b404-1eb840c8be6b",
+    "status": "open-like",
+    "date": "2026-11-02",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 16,
+    "stC": 10.39
+   },
+   {
+    "id": "3eb98351-25e1-3b66-a06e-19622f8ad77d",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 15,
+    "stC": 11.45
+   },
+   {
+    "id": "c05e6bcf-b6cf-346f-807d-8a41cfb1c0c6",
+    "status": "ice-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 50.0,
+    "clearPct": 50.0,
+    "clearPx": 16,
+    "stC": 15.35
+   },
+   {
+    "id": "dc1e8bcd-3aaa-3c04-9ee8-80e3873bef1c",
+    "status": "ice-like",
+    "date": "2026-12-05",
+    "satellite": "Landsat 9",
+    "snowIcePct": 100.0,
+    "clearPct": 100.0,
+    "clearPx": 15,
+    "stC": -3.16
+   },
+   {
+    "id": "cb16c6c2-4518-3355-86dc-2648fd7fd5c2",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 15,
+    "stC": 17.54
+   },
+   {
+    "id": "1219015b-87b1-3553-8316-744721efcaa1",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 15,
+    "stC": 14.36
+   },
+   {
+    "id": "0a999098-cb1d-3ba0-b028-7a20f1818e57",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 8.3,
+    "clearPct": 50.0,
+    "clearPx": 12,
+    "stC": 15.34
+   },
+   {
+    "id": "e7166d4c-55f1-3aa2-a436-236bedf81440",
+    "status": "open-like",
+    "date": "2026-12-05",
+    "satellite": "Landsat 9",
+    "snowIcePct": 33.3,
+    "clearPct": 50.0,
+    "clearPx": 15,
+    "stC": 2.36
+   },
+   {
+    "id": "5ee4b12c-2bd6-3526-a47a-05f3723be246",
+    "status": "open-like",
+    "date": "2026-11-02",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 18,
+    "stC": 9.52
+   },
+   {
+    "id": "aed49042-ec8f-3eb2-8af4-7963e3d13d18",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 50.0,
+    "clearPx": 16,
+    "stC": 14.56
+   },
+   {
+    "id": "dd3a5719-f8a6-37a4-9816-04a92bae07cf",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 16.7,
+    "clearPct": 100.0,
+    "clearPx": 12,
+    "stC": 17.0
+   },
+   {
+    "id": "cd9f99ee-2fdf-3eb2-8957-76d38f93463c",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 14,
+    "stC": 17.11
+   },
+   {
+    "id": "01163222-b632-3bde-bdac-788932541d8e",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 17.6,
+    "clearPct": 100.0,
+    "clearPx": 17,
+    "stC": 14.35
+   },
+   {
+    "id": "7a0cb65b-0106-34f1-9d22-c97960015569",
+    "status": "ice-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 69.2,
+    "clearPct": 86.7,
+    "clearPx": 26,
+    "stC": 2.63
+   },
+   {
+    "id": "16c328d9-b916-3538-8ee2-d430f82566cf",
+    "status": "ice-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 93.3,
+    "clearPct": 50.0,
+    "clearPx": 15,
+    "stC": 1.7
+   },
+   {
+    "id": "854f8cd4-6d13-337c-b7c1-a8f107f063ba",
+    "status": "ice-like",
+    "date": "2026-11-04",
+    "satellite": "Landsat 8",
+    "snowIcePct": 100.0,
+    "clearPct": 50.0,
+    "clearPx": 16,
+    "stC": -4.48
+   },
+   {
+    "id": "17901de1-3059-3cd8-b0d7-5b301b5aa3b7",
+    "status": "open-like",
+    "date": "2026-11-02",
+    "satellite": "Landsat 8",
+    "snowIcePct": 11.1,
+    "clearPct": 100.0,
+    "clearPx": 18,
+    "stC": 9.45
+   },
+   {
+    "id": "d5ee2875-e59f-3992-bd01-5fa071f8fe4b",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 15,
+    "stC": 13.1
+   },
+   {
+    "id": "0844eb38-cec5-3124-ae49-c4aa7efc1895",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 15,
+    "stC": 15.16
+   },
+   {
+    "id": "fffd2ae4-5b3b-36e2-a25e-473648296c8e",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 28.6,
+    "clearPct": 100.0,
+    "clearPx": 14,
+    "stC": 14.05
+   },
+   {
+    "id": "6ff069c3-babc-36b8-988e-f4b6c1c863e9",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 13,
+    "stC": 12.86
+   },
+   {
+    "id": "8f544273-1abf-3860-8dda-5a913df3a220",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 7.7,
+    "clearPct": 100.0,
+    "clearPx": 13,
+    "stC": 15.15
+   },
+   {
+    "id": "e67e717d-dc82-37f2-9ac4-a053576ab271",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 50.0,
+    "clearPx": 13,
+    "stC": 13.38
+   },
+   {
+    "id": "f89e46cc-0fce-340e-9e08-f386f2f87e73",
+    "status": "ice-like",
+    "date": "2026-12-05",
+    "satellite": "Landsat 9",
+    "snowIcePct": 61.5,
+    "clearPct": 100.0,
+    "clearPx": 13,
+    "stC": -1.92
+   },
+   {
+    "id": "c571fad1-7536-3608-9f8f-aa44b0974f57",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 13,
+    "stC": 13.0
+   },
+   {
+    "id": "f5ffc4d0-5a3f-3d94-923d-1ad4da742845",
+    "status": "ice-like",
+    "date": "2026-11-04",
+    "satellite": "Landsat 8",
+    "snowIcePct": 100.0,
+    "clearPct": 100.0,
+    "clearPx": 14,
+    "stC": -0.1
+   },
+   {
+    "id": "1d950f02-994d-3e03-a6d1-3f4ae3088277",
+    "status": "open-like",
+    "date": "2026-11-02",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 15,
+    "stC": 8.05
+   },
+   {
+    "id": "bf29b2c5-9616-37b3-ab9e-df425cf2a0f4",
+    "status": "ice-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 100.0,
+    "clearPct": 81.2,
+    "clearPx": 26,
+    "stC": 1.43
+   },
+   {
+    "id": "2e3727b2-c1e8-3634-bf20-307722f9f20b",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 11,
+    "stC": 13.99
+   },
+   {
+    "id": "97b20a94-b1d2-3e4d-bb80-994fa50f0acd",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 50.0,
+    "clearPx": 10,
+    "stC": null
+   },
+   {
+    "id": "5eb6327c-6e6e-3175-ac6b-34c67f7c78bc",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 14,
+    "stC": 18.0
+   },
+   {
+    "id": "d361d61e-19d7-3807-93e6-519dbc634a6d",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 14,
+    "stC": 18.58
+   },
+   {
+    "id": "89890a7d-a32e-3e34-96ad-82f596a7c57c",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 15.4,
+    "clearPct": 100.0,
+    "clearPx": 13,
+    "stC": 14.61
+   },
+   {
+    "id": "adb3b6fa-1426-3d34-b9b5-7aa5b055296f",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 30,
+    "stC": 12.58
+   },
+   {
+    "id": "ddc33556-3a5d-36b8-a040-0d424ef9ee7b",
+    "status": "open-like",
+    "date": "2026-11-04",
+    "satellite": "Landsat 8",
+    "snowIcePct": 26.7,
+    "clearPct": 50.0,
+    "clearPx": 15,
+    "stC": 6.94
+   },
+   {
+    "id": "21a7eff3-6950-379e-90a1-404f1ee604b5",
+    "status": "ice-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 100.0,
+    "clearPct": 100.0,
+    "clearPx": 30,
+    "stC": 1.04
+   },
+   {
+    "id": "e6090bac-41ca-3ae8-9012-625e8efd7e49",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 50.0,
+    "clearPx": 6,
+    "stC": null
+   },
+   {
+    "id": "7302cb93-e427-35d8-b1fa-73cafb787679",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 12,
+    "stC": 13.36
+   },
+   {
+    "id": "2be9e7b4-a08b-3ee9-ac63-b10a5a65cac7",
+    "status": "open-like",
+    "date": "2026-11-02",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 13,
+    "stC": 7.07
+   },
+   {
+    "id": "0f960cb4-ad88-331b-b977-815517402e6f",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 14,
+    "stC": 13.76
+   },
+   {
+    "id": "60d5f9bb-7bd9-3d6d-b3fd-d77698cb73de",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 14.3,
+    "clearPct": 100.0,
+    "clearPx": 28,
+    "stC": 12.87
+   },
+   {
+    "id": "94dcd523-65b8-3ab1-9afb-04bf919d225f",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 7.1,
+    "clearPct": 100.0,
+    "clearPx": 14,
+    "stC": 14.23
+   },
+   {
+    "id": "a35b790e-de95-3dfc-88d7-b98a6b6bad42",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 7.7,
+    "clearPct": 100.0,
+    "clearPx": 13,
+    "stC": 14.64
+   },
+   {
+    "id": "e382acf7-d015-38e3-899d-a3fba42d3baa",
+    "status": "open-like",
+    "date": "2026-11-02",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 12,
+    "stC": 12.5
+   },
+   {
+    "id": "e0135c40-b925-328d-b8f7-d908df9f105e",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 14.3,
+    "clearPct": 100.0,
+    "clearPx": 28,
+    "stC": 5.42
+   },
+   {
+    "id": "8dfa454b-7176-3296-ba9e-5fcf746db654",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 15,
+    "stC": 14.25
+   },
+   {
+    "id": "f0c9cd05-6e6b-3dd0-9aee-fc36a7738166",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 8.3,
+    "clearPct": 50.0,
+    "clearPx": 12,
+    "stC": 12.13
+   },
+   {
+    "id": "249f1aba-1858-37c4-a169-55da98180a54",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 15,
+    "stC": 12.89
+   },
+   {
+    "id": "75a92d0c-f33e-3c58-8fed-5d2343c48e6c",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 7.1,
+    "clearPct": 100.0,
+    "clearPx": 28,
+    "stC": 14.64
+   },
+   {
+    "id": "17b6e25e-bc62-3e50-863d-f3b092b770e4",
+    "status": "open-like",
+    "date": "2026-11-02",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 12,
+    "stC": 11.42
+   },
+   {
+    "id": "f6602725-5551-3b0f-b8b4-36067f99af04",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 13,
+    "stC": 13.74
+   },
+   {
+    "id": "616a2afc-70be-3236-8d51-507bc1daf36d",
+    "status": "ice-like",
+    "date": "2026-12-05",
+    "satellite": "Landsat 9",
+    "snowIcePct": 92.3,
+    "clearPct": 100.0,
+    "clearPx": 13,
+    "stC": -3.18
+   },
+   {
+    "id": "1fcae3b6-a573-3657-9dcd-15d01199ee81",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 50.0,
+    "clearPx": 11,
+    "stC": 16.07
+   },
+   {
+    "id": "06f2e0b0-849d-39b7-9adb-0afdc804598a",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 12,
+    "stC": 12.4
+   },
+   {
+    "id": "eb822084-8669-347f-be66-b0dd9b2a5536",
+    "status": "ice-like",
+    "date": "2026-12-05",
+    "satellite": "Landsat 9",
+    "snowIcePct": 100.0,
+    "clearPct": 50.0,
+    "clearPx": 14,
+    "stC": -13.41
+   },
+   {
+    "id": "d5ec2801-2b6c-372f-92f4-c30b2b1179ae",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 13,
+    "stC": 14.0
+   },
+   {
+    "id": "6872a4e2-c1fb-3ee7-8e36-b466f80b1eb9",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 14.3,
+    "clearPct": 100.0,
+    "clearPx": 14,
+    "stC": 12.32
+   },
+   {
+    "id": "c61a25de-f76b-3f27-bc82-254985e133b0",
+    "status": "ice-like",
+    "date": "2026-12-05",
+    "satellite": "Landsat 9",
+    "snowIcePct": 91.7,
+    "clearPct": 100.0,
+    "clearPx": 12,
+    "stC": -0.12
+   },
+   {
+    "id": "af5aaefa-4612-3c02-b571-166f35389da8",
+    "status": "open-like",
+    "date": "2026-11-04",
+    "satellite": "Landsat 8",
+    "snowIcePct": 16.7,
+    "clearPct": 50.0,
+    "clearPx": 12,
+    "stC": 10.32
+   },
+   {
+    "id": "eb7be0ed-a5ba-355d-8357-d26240d228a5",
+    "status": "open-like",
+    "date": "2026-11-02",
+    "satellite": "Landsat 8",
+    "snowIcePct": 8.3,
+    "clearPct": 100.0,
+    "clearPx": 12,
+    "stC": 8.64
+   },
+   {
+    "id": "7571f6d0-0962-3bf4-92d0-274863c19308",
+    "status": "open-like",
+    "date": "2026-12-05",
+    "satellite": "Landsat 9",
+    "snowIcePct": 0.0,
+    "clearPct": 78.6,
+    "clearPx": 11,
+    "stC": -2.1
+   },
+   {
+    "id": "0145fe65-029e-39b2-a8ff-2308a802b574",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 7.1,
+    "clearPct": 100.0,
+    "clearPx": 28,
+    "stC": 6.84
+   },
+   {
+    "id": "a5eb3691-80e0-32bd-a08e-15eda7d78d51",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 7.7,
+    "clearPct": 100.0,
+    "clearPx": 13,
+    "stC": 14.4
+   },
+   {
+    "id": "3a7d0db7-77ef-3916-b45f-ac58ac9b3de9",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 13,
+    "stC": 13.63
+   },
+   {
+    "id": "0c88d7bf-0618-30c9-9aa9-bf6ffc8c00e6",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 20.0,
+    "clearPct": 100.0,
+    "clearPx": 15,
+    "stC": 16.05
+   },
+   {
+    "id": "7217d32d-4709-3295-a927-9bcca0dfdad2",
+    "status": "open-like",
+    "date": "2026-11-02",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 11,
+    "stC": 10.2
+   },
+   {
+    "id": "081c317d-7cf4-3bc5-8956-dde521af28b7",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 13,
+    "stC": 10.43
+   },
+   {
+    "id": "719c38f8-37c5-38d5-9b39-fc21dcb63f1e",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 15.4,
+    "clearPct": 50.0,
+    "clearPx": 13,
+    "stC": 16.63
+   },
+   {
+    "id": "e2d12aa2-8ba4-3536-b109-9a1e18f1d9a1",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 11,
+    "stC": 14.89
+   },
+   {
+    "id": "71a39372-5f54-38a0-bc80-6ae464a3e1a9",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 15,
+    "stC": 11.95
+   },
+   {
+    "id": "ac7a364a-067b-36ea-b72d-659696e6d179",
+    "status": "open-like",
+    "date": "2026-11-02",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 14,
+    "stC": 8.49
+   },
+   {
+    "id": "3950ecea-9bd5-36e2-9eb0-cb530ddc1af6",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 15.4,
+    "clearPct": 100.0,
+    "clearPx": 13,
+    "stC": 13.83
+   },
+   {
+    "id": "d4c7a1ee-2262-3a91-aa9d-a58960cfa01a",
+    "status": "ice-like",
+    "date": "2026-11-04",
+    "satellite": "Landsat 8",
+    "snowIcePct": 88.5,
+    "clearPct": 100.0,
+    "clearPx": 26,
+    "stC": -3.95
+   },
+   {
+    "id": "24fc77de-0939-352d-8671-d97bf742c2cb",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 8.3,
+    "clearPct": 100.0,
+    "clearPx": 12,
+    "stC": 14.65
+   },
+   {
+    "id": "aacb05aa-71e0-34c9-83b2-8177f3e08e5d",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 13,
+    "stC": 9.12
+   },
+   {
+    "id": "cbaf206b-93b3-309c-b124-56dcd9ade02f",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 30.8,
+    "clearPct": 50.0,
+    "clearPx": 13,
+    "stC": 5.88
+   },
+   {
+    "id": "3b64e8b2-2190-393a-a5b5-3bd6c9927e49",
+    "status": "open-like",
+    "date": "2026-11-02",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 12,
+    "stC": 7.37
+   },
+   {
+    "id": "55f2ebe7-78b1-3886-b513-e079c2e39c40",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 12,
+    "stC": 17.98
+   },
+   {
+    "id": "2ce4703e-0e7a-3e80-851b-9681cd3a5a95",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 50.0,
+    "clearPx": 11,
+    "stC": 15.09
+   },
+   {
+    "id": "cb175260-1f39-34cd-9bc6-0533e0e5a23a",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 50.0,
+    "clearPx": 8,
+    "stC": null
+   },
+   {
+    "id": "57c710c0-5218-3fa6-9885-f53594574f0f",
+    "status": "open-like",
+    "date": "2026-11-02",
+    "satellite": "Landsat 8",
+    "snowIcePct": 9.1,
+    "clearPct": 100.0,
+    "clearPx": 11,
+    "stC": 7.6
+   },
+   {
+    "id": "3b78d577-bc5f-3d57-9171-287f741cd727",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 12,
+    "stC": 11.26
+   },
+   {
+    "id": "4f91fa53-412a-3145-b9b5-26fbb9d6b642",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 13,
+    "stC": 14.04
+   },
+   {
+    "id": "7707fefb-6168-3ea1-80a1-1a1992238378",
+    "status": "open-like",
+    "date": "2026-11-02",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 58.3,
+    "clearPx": 7,
+    "stC": null
+   },
+   {
+    "id": "46e863d1-e630-39f9-925c-2115a259cb65",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 12,
+    "stC": 15.27
+   },
+   {
+    "id": "484855cd-8d6c-3eee-8ec4-35a13d73a555",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 14,
+    "stC": 13.84
+   },
+   {
+    "id": "74804578-5022-3027-ad8f-5b383d9fc5f6",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 12,
+    "stC": 15.43
+   },
+   {
+    "id": "84b1e69f-06f3-3397-ba21-15eed4cad9e6",
+    "status": "open-like",
+    "date": "2026-11-02",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 10,
+    "stC": null
+   },
+   {
+    "id": "cc77d831-f165-3be3-be2a-dc464c9cffdd",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 13,
+    "stC": 11.64
+   },
+   {
+    "id": "254d83c7-f96a-303f-85f3-17f28098c93f",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 12,
+    "stC": 14.12
+   },
+   {
+    "id": "0db73cd4-b7fd-3d9f-a674-496f15de612f",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 65.0,
+    "clearPx": 13,
+    "stC": null
+   },
+   {
+    "id": "5da37869-dff9-37ca-b52a-96591b3a85dd",
+    "status": "ice-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 78.3,
+    "clearPct": 95.8,
+    "clearPx": 23,
+    "stC": 2.35
+   },
+   {
+    "id": "40ccee9f-9d47-3aed-8c00-86026317f5e8",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 96.2,
+    "clearPx": 25,
+    "stC": 9.74
+   },
+   {
+    "id": "163276b9-7c88-3951-837a-c3d4226390c9",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 9.1,
+    "clearPct": 100.0,
+    "clearPx": 11,
+    "stC": 9.02
+   },
+   {
+    "id": "415a6206-241e-3944-8c11-152577f4d8d0",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 12,
+    "stC": 15.98
+   },
+   {
+    "id": "49109c39-5b23-357a-acf9-929a290ff22e",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 12,
+    "stC": 14.16
+   },
+   {
+    "id": "30cc33f5-00c3-3550-b153-1bdfbe95a4a1",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 11,
+    "stC": 14.41
+   },
+   {
+    "id": "27e59795-91e7-3f33-9187-ed28538c1253",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 9,
+    "stC": null
+   },
+   {
+    "id": "c4957c4e-c595-33f9-a5c9-15d6f8ff793d",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 27.3,
+    "clearPct": 50.0,
+    "clearPx": 11,
+    "stC": 15.78
+   },
+   {
+    "id": "0f4d177c-d4f0-3159-87fe-9002a63eaa5f",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 11,
+    "stC": 15.91
+   },
+   {
+    "id": "fe490b7d-8c2f-346d-97de-c0295091c4fb",
+    "status": "open-like",
+    "date": "2026-11-02",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 11,
+    "stC": 6.82
+   },
+   {
+    "id": "4aa466de-e5a1-3b26-9bc8-e2e869f02758",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 10,
+    "stC": null
+   },
+   {
+    "id": "474cd8d5-1f00-3e97-be8c-850a115630d9",
+    "status": "ice-like",
+    "date": "2026-12-05",
+    "satellite": "Landsat 9",
+    "snowIcePct": 69.2,
+    "clearPct": 100.0,
+    "clearPx": 13,
+    "stC": -4.03
+   },
+   {
+    "id": "eb4c09cd-0b71-3ffd-987e-4cd8ef1703ba",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 13,
+    "stC": 14.85
+   },
+   {
+    "id": "89a5281e-9344-34f1-bf49-c640278d81ae",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 81.8,
+    "clearPx": 9,
+    "stC": null
+   },
+   {
+    "id": "e75ad753-d247-3785-a719-e21828bf8a77",
+    "status": "open-like",
+    "date": "2026-11-11",
+    "satellite": "Landsat 8",
+    "snowIcePct": 0.0,
+    "clearPct": 100.0,
+    "clearPx": 12,
+    "stC": 10.0
+   }
+  ]
  }
 }
