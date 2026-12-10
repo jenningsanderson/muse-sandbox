@@ -1,27 +1,27 @@
 {
- "mckean": {
-  "generated_at": "2026-12-09T19:46:21+00:00",
-  "latest": {
-   "optical_date": "2026-12-07",
-   "basin_snow_pct": 71.0,
-   "basin_snow_date": "2026-12-02",
-   "snowline_m": 1609
+  "mckean": {
+    "generated_at": "2026-12-09T19:46:21Z",
+    "latest": {
+      "optical_date": "2026-12-07",
+      "basin_snow_pct": 71.0,
+      "basin_snow_date": "2026-12-02",
+      "snowline_m": 1609
+    },
+    "n_entries": 22
   },
-  "n_entries": 22
- },
- "morrell": {
-  "generated_at": "2026-12-08T21:43:39+00:00",
-  "latest": {
-   "optical_date": "2026-12-03",
-   "basin_snow_pct": 86.2,
-   "basin_snow_date": "2026-12-03",
-   "snowline_m": 1737
+  "morrell": {
+    "generated_at": "2026-12-08T21:43:00Z",
+    "latest": {
+      "optical_date": "2026-12-03",
+      "basin_snow_pct": 86.2,
+      "basin_snow_date": "2026-12-03",
+      "snowline_m": 1737
+    },
+    "n_entries": 9
   },
-  "n_entries": 9
- },
- "helena": {
-  "generated_for_date": "2026-12-09",
-  "n_polygons": 1226,
-  "radius_km": 150
- }
+  "helena": {
+    "generated_for_date": "2026-12-09",
+    "n_polygons": 1226,
+    "radius_km": 150
+  }
 }
