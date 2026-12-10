@@ -203,7 +203,10 @@ export default function LakeDetail({ lakeId }) {
 
   return (
     <div className="lake-detail">
-      <p className="back-link"><a href="#/lake-ice">← All lakes</a></p>
+      <p className="back-link"><a href="#/lake-ice">← All lakes</a>{' · '}
+        <a href={`${import.meta.env.BASE_URL}exports/helena-lake-ice.kml`}>
+          Field export (KML)
+        </a></p>
       <h1>{lake.name}</h1>
       <p className="lede">
         {lake.subtype} · {lake.area_km2.toFixed(3)} km² · {lake.dist_km.toFixed(1)} km

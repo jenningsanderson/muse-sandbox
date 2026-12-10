@@ -164,6 +164,13 @@ export default function LakeIceView() {
         optical snow/ice is the cross-check; where the two disagree, smooth black ice
         is the leading suspect. Data as of {layersData.generated_for_date}.
       </p>
+      <p className="export-link">
+        <a href={`${import.meta.env.BASE_URL}exports/helena-lake-ice.kml`}>
+          Field export (KML)
+        </a>{' '}
+        — frozen/candidate lakes and within-lake rough/smooth zones, for Gaia
+        GPS or GIS.
+      </p>
 
       <div className="chips">
         {GROUPS.map((g, i) => (
