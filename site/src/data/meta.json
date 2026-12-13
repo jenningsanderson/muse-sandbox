@@ -1,13 +1,13 @@
 {
   "mckean": {
-    "generated_at": "2026-12-09T19:46:21Z",
+    "generated_at": "2026-12-11T19:47:00Z",
     "latest": {
-      "optical_date": "2026-12-07",
+      "optical_date": "2026-12-09",
       "basin_snow_pct": 71.0,
       "basin_snow_date": "2026-12-02",
       "snowline_m": 1609
     },
-    "n_entries": 22
+    "n_entries": 24
   },
   "morrell": {
     "generated_at": "2026-12-10T21:43:37Z",
