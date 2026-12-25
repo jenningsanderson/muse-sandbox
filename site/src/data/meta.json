@@ -10,14 +10,14 @@
     "n_entries": 32
   },
   "morrell": {
-    "generated_at": "2026-12-22T21:43:37Z",
+    "generated_at": "2026-12-24T21:43:57Z",
     "latest": {
-      "optical_date": "2026-12-18",
-      "basin_snow_pct": 86.2,
-      "basin_snow_date": "2026-12-03",
-      "snowline_m": 1737
+      "optical_date": "2026-12-23",
+      "basin_snow_pct": 93.7,
+      "basin_snow_date": "2026-12-23",
+      "snowline_m": null
     },
-    "n_entries": 13
+    "n_entries": 14
   },
   "helena": {
     "generated_for_date": "2026-12-13",
